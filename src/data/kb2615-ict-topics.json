@@ -1,0 +1,86 @@
+[
+  {
+    "id": "kb-ict-1",
+    "label": "ICT Basics & Standards",
+    "storedTopic": "ICT Basics & Standards",
+    "description": "Функции ИКТ, совместимость, стандарты и цикл обработки информации.",
+    "questionCount": 12
+  },
+  {
+    "id": "kb-ict-2",
+    "label": "Computer Systems & Hardware",
+    "storedTopic": "Computer Systems & Hardware",
+    "description": "RAM/ROM, CPU, устройства ввода/вывода, носители и классификация ПК.",
+    "questionCount": 17
+  },
+  {
+    "id": "kb-ict-3",
+    "label": "Software, Licensing & Emerging Tech",
+    "storedTopic": "Software, Licensing & Emerging Tech",
+    "description": "ОС, драйверы, лицензии (Freeware/Shareware), ИИ, VR, биометрия и квантовая криптография.",
+    "questionCount": 17
+  },
+  {
+    "id": "kb-ict-4",
+    "label": "HCI & Ergonomics",
+    "storedTopic": "HCI & Ergonomics",
+    "description": "GUI/CLI, голосовой и сенсорный интерфейсы, UX, обратная связь и эргономика.",
+    "questionCount": 15
+  },
+  {
+    "id": "kb-ict-5",
+    "label": "File Management",
+    "storedTopic": "File Management",
+    "description": "Копирование, перемещение, Shift/Ctrl-выделение, иерархия папок и расширения.",
+    "questionCount": 15
+  },
+  {
+    "id": "kb-ict-6",
+    "label": "Database Systems",
+    "storedTopic": "Database Systems",
+    "description": "Таблицы, поля, кортежи, первичные ключи, типы данных, запросы и агрегации.",
+    "questionCount": 17
+  },
+  {
+    "id": "kb-ict-7",
+    "label": "Spreadsheets & Modelling",
+    "storedTopic": "Spreadsheets & Modelling",
+    "description": "Абсолютные ссылки ($), AVERAGE, граничные значения, What-if анализ и диаграммы.",
+    "questionCount": 18
+  },
+  {
+    "id": "kb-ict-8",
+    "label": "Multimedia Technologies",
+    "storedTopic": "Multimedia Technologies",
+    "description": "Интерактивность, видео, аудио, анимация, графика и сжатие файлов.",
+    "questionCount": 15
+  },
+  {
+    "id": "kb-ict-9",
+    "label": "Computer Networks",
+    "storedTopic": "Computer Networks",
+    "description": "Router, Switch, Hub, NIC, модем, LAN/WAN/Intranet, Wi-Fi, Bluetooth и скорость передачи.",
+    "questionCount": 18
+  },
+  {
+    "id": "kb-ict-10",
+    "label": "Internet Technologies",
+    "storedTopic": "Internet Technologies",
+    "description": "DNS, SMTP/IMAP/POP3, HTTP/HTTPS, FTP, IPv4, URL/URN и порты 25/110/143.",
+    "questionCount": 17
+  },
+  {
+    "id": "kb-ict-11",
+    "label": "Web Authoring",
+    "storedTopic": "Web Authoring",
+    "description": "Слои веб-разработки, теги HTML, атрибуты href/src и свойства CSS.",
+    "questionCount": 17
+  },
+  {
+    "id": "kb-ict-12",
+    "label": "Cybersecurity, Safety & Ethics",
+    "storedTopic": "Cybersecurity, Safety & Ethics",
+    "description": "Триада CIA, вредоносное ПО, фишинг, шифрование, firewall, IDS, бэкапы и ТБ в лаборатории.",
+    "questionCount": 22
+  }
+]

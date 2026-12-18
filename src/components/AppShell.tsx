@@ -15,16 +15,21 @@ export function AppShell() {
     })
     : undefined
 
-  const pathSubject: Subject | undefined = SUBJECTS.find((subject) => location.pathname.startsWith(getSubjectMeta(subject).path))
-  const resolvedSubject = pathSubject ?? (location.pathname.startsWith('/history') ? 'ict' : attemptSubject)
-  const sectionSubject = resolvedSubject ? getSubjectMeta(resolvedSubject).title : null
+  const decodedPath = (() => {
+    try { return decodeURIComponent(location.pathname) } catch { return location.pathname }
+  })()
+  const pathSubject: Subject | undefined = SUBJECTS.find((subject) => decodedPath.startsWith(getSubjectMeta(subject).path))
+  const resolvedSubject = pathSubject ?? (decodedPath.startsWith('/history') ? 'ict' : attemptSubject)
+  const isKb2615 = decodedPath.startsWith('/2615кб') || decodedPath.startsWith('/2615kb') || resolvedSubject?.startsWith('kb2615-')
+  const sectionSubject = resolvedSubject ? getSubjectMeta(resolvedSubject).title : isKb2615 ? '2615КБ' : null
+  const homePath = isKb2615 ? '/2615кб' : '/'
 
   return (
     <div className="app-shell flex min-h-screen flex-col">
       <header className="sticky top-0 z-20 border-b border-[var(--line)] bg-[var(--surface)]/95 backdrop-blur">
         <div className="page-container flex h-[68px] items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
-            <Link aria-label="Главная" className="flex min-h-11 items-center gap-2 rounded-xl pr-1" to="/">
+            <Link aria-label="Главная" className="flex min-h-11 items-center gap-2 rounded-xl pr-1" to={homePath}>
               <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-blue-600 text-base font-bold text-white dark:bg-blue-500" aria-hidden="true">A</span>
               <span className="text-base font-semibold tracking-tight">ALBERT</span>
             </Link>

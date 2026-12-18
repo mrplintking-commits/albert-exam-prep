@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kb-calc-1",
+    "label": "Sets & Set Operations",
+    "storedTopic": "Sets & Set Operations",
+    "description": "Задание множеств перечислением элементов и операции объединения, пересечения, разности.",
+    "questionCount": 10
+  },
+  {
+    "id": "kb-calc-2",
+    "label": "Limits of Functions",
+    "storedTopic": "Limits of Functions",
+    "description": "Рациональные, иррациональные пределы, первый и второй замечательные пределы.",
+    "questionCount": 10
+  },
+  {
+    "id": "kb-calc-3",
+    "label": "Derivatives, Tangents & Normals",
+    "storedTopic": "Derivatives, Tangents & Normals",
+    "description": "Неявные и параметрические производные, высшие производные, уравнения касательной и нормали.",
+    "questionCount": 10
+  },
+  {
+    "id": "kb-calc-4",
+    "label": "Indefinite & Definite Integrals",
+    "storedTopic": "Indefinite & Definite Integrals",
+    "description": "Интегрирование рациональных дробей, тригонометрические подстановки и определённые интегралы.",
+    "questionCount": 10
+  },
+  {
+    "id": "kb-calc-5",
+    "label": "Areas & Arc Lengths",
+    "storedTopic": "Areas & Arc Lengths",
+    "description": "Площади фигур в декартовых и полярных координатах, длины дуг кривых.",
+    "questionCount": 10
+  },
+  {
+    "id": "kb-calc-6",
+    "label": "Differential Equations & Series",
+    "storedTopic": "Differential Equations & Series",
+    "description": "Суммы и сходимость числовых рядов, задача Коши и вид частного решения ДУ.",
+    "questionCount": 10
+  }
+]

@@ -83,7 +83,7 @@ export function SubjectDashboardPage({
   return (
     <main className="page-container py-6 sm:py-9">
       <div className="mb-5 flex items-center gap-2 text-sm text-[var(--muted)]">
-        <Link className="inline-flex min-h-11 items-center hover:text-blue-700 dark:hover:text-blue-300" to="/">Главная</Link>
+        <Link className="inline-flex min-h-11 items-center hover:text-blue-700 dark:hover:text-blue-300" to={meta.homePath}>Главная</Link>
         <span aria-hidden="true">/</span><span className="font-medium text-[var(--ink)]">{title}</span>
       </div>
 

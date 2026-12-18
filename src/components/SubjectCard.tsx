@@ -1,13 +1,13 @@
 import { ArrowUpRight, LockKeyhole, Monitor, ShieldCheck, Sigma } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import type { Subject } from '../domain/types'
+import type { SubjectIcon } from '../domain/types'
 
 export interface SubjectCardProps {
   title: string
   description: string
   href?: string
   available: boolean
-  icon: Subject
+  icon: SubjectIcon
 }
 
 const iconFor = { ict: Monitor, infsec: ShieldCheck, calculus: Sigma }

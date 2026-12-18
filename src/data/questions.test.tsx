@@ -1,8 +1,8 @@
 import { render } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import { MathContent } from '../components/MathContent'
-import { calculusQuestions, ictQuestions, infsecQuestions } from './questions'
-import { CALCULUS_TOPICS, ICT_TOPICS, INFSEC_TOPICS } from '../domain/topics'
+import { calculusQuestions, ictQuestions, infsecQuestions, kb2615CalculusQuestions, kb2615IctQuestions } from './questions'
+import { CALCULUS_TOPICS, ICT_TOPICS, INFSEC_TOPICS, KB2615_CALCULUS_TOPICS, KB2615_ICT_TOPICS } from '../domain/topics'
 import { getCorrectIndices } from '../domain/attempts'
 
 describe('prepared ICT question bank', () => {
@@ -116,6 +116,31 @@ describe('prepared InfoSec question bank', () => {
 
   it('renders every InfoSec question, option, hint, and solution without KaTeX errors', () => {
     for (const question of infsecQuestions) {
+      const texts = [question.question, ...question.options, question.hint, question.formula, question.solution].filter(Boolean)
+      for (const text of texts) {
+        const { container, unmount } = render(<MathContent content={text} />)
+        expect(container.querySelector('.math-error')).toBeNull()
+        unmount()
+      }
+    }
+  })
+})
+
+describe('prepared 2615КБ question banks', () => {
+  it('loads all 200 ICT (2615КБ) and 60 Calculus (2615КБ) questions with valid topics', () => {
+    expect(kb2615IctQuestions).toHaveLength(200)
+    expect(new Set(kb2615IctQuestions.map((q) => q.id)).size).toBe(200)
+    expect(KB2615_ICT_TOPICS).toHaveLength(12)
+    expect(KB2615_ICT_TOPICS.reduce((sum, t) => sum + (t.questionCount ?? 0), 0)).toBe(200)
+
+    expect(kb2615CalculusQuestions).toHaveLength(60)
+    expect(new Set(kb2615CalculusQuestions.map((q) => q.id)).size).toBe(60)
+    expect(KB2615_CALCULUS_TOPICS).toHaveLength(6)
+    expect(KB2615_CALCULUS_TOPICS.reduce((sum, t) => sum + (t.questionCount ?? 0), 0)).toBe(60)
+  })
+
+  it('renders every 2615КБ ICT and Calculus question without KaTeX errors', () => {
+    for (const question of [...kb2615IctQuestions, ...kb2615CalculusQuestions]) {
       const texts = [question.question, ...question.options, question.hint, question.formula, question.solution].filter(Boolean)
       for (const text of texts) {
         const { container, unmount } = render(<MathContent content={text} />)

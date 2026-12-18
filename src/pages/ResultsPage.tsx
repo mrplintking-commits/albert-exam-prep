@@ -136,7 +136,7 @@ export function ResultsPage() {
       <nav className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-3" aria-label="Действия после теста">
         {summary.missedQuestionIds.length > 0 && <button className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 text-sm font-semibold text-white hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-400 sm:col-span-1" type="button" onClick={retry}><RotateCcw size={16} aria-hidden="true" /> Повторить ошибки</button>}
         <Link className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 text-sm font-semibold hover:border-blue-300" to={getSubjectMeta(attempt.subject).path}><BookOpenCheck size={16} aria-hidden="true" /> Новый тест</Link>
-        <Link className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 text-sm font-semibold hover:border-blue-300" to="/">На главную</Link>
+        <Link className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 text-sm font-semibold hover:border-blue-300" to={getSubjectMeta(attempt.subject).homePath}>На главную</Link>
       </nav>
 
       {pendingRetry && <div className="fixed inset-0 z-40 grid place-items-center bg-slate-950/45 p-4" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setPendingRetry(null) }}>

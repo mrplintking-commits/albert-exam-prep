@@ -21,7 +21,8 @@ export interface Question {
 
 export type AttemptMode = 'exam' | 'topic' | 'retry'
 export type AttemptStatus = 'active' | 'completed'
-export type Subject = 'ict' | 'infsec' | 'calculus'
+export type Subject = 'ict' | 'infsec' | 'calculus' | 'kb2615-ict' | 'kb2615-calculus'
+export type SubjectIcon = 'ict' | 'infsec' | 'calculus'
 
 export type AttemptAnswer = number | number[] | null
 

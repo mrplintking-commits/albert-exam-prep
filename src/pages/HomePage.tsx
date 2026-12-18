@@ -1,10 +1,10 @@
 import { ArrowRight, History } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SubjectCard } from '../components/SubjectCard'
-import { SUBJECT_META, SUBJECTS } from '../domain/subjects'
+import { MAIN_SUBJECTS, SUBJECT_META } from '../domain/subjects'
 
 export function HomePage() {
-  const subjects = SUBJECTS.map((id) => {
+  const subjects = MAIN_SUBJECTS.map((id) => {
     const meta = SUBJECT_META[id]
     return {
       title: meta.title,
