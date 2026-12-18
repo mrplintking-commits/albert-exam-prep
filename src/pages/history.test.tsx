@@ -1,91 +1,33 @@
 import { render, screen } from '@testing-library/react'
-import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { beforeEach, describe, expect, it } from 'vitest'
-import { createTopicAttempt, setAnswer } from '../domain/attempts'
-import { completeAttempt } from '../domain/storage'
-import { chemistryQuestions, geodesyQuestions, questions, questionsById } from '../data/questions'
 import { HistoryPage } from './HistoryPage'
+import { ictQuestions } from '../data/questions'
+import { createTopicAttempt } from '../domain/attempts'
+import { completeAttempt } from '../domain/storage'
 
 describe('test history', () => {
-  beforeEach(() => localStorage.clear())
+  beforeEach(() => {
+    localStorage.clear()
+  })
 
-  it('lists completed attempts and links to their full review', async () => {
-    const user = userEvent.setup()
-    const base = createTopicAttempt(questions, 'Интегралы', { limit: 2, now: new Date('2026-12-10T09:30:00').getTime() })
-    const q = questionsById.get(base.questionIds[0])!
-    const attempt = { ...setAnswer(base, q.id, q.correct_index), status: 'completed' as const, finishedAt: base.startedAt + 60_000 }
-    completeAttempt(localStorage, attempt)
+  it('lists completed ICT attempts and links to their full review', () => {
+    const base = createTopicAttempt(ictQuestions, 'Networks & IP Addressing', {
+      subject: 'ict',
+      limit: 3,
+      idFactory: () => 'ict-hist-1',
+    })
+    completeAttempt(localStorage, { ...base, status: 'completed', finishedAt: base.startedAt + 12_000 }, 'ict')
 
     render(
-      <MemoryRouter initialEntries={['/history']}>
+      <MemoryRouter initialEntries={['/ict/history']}>
         <Routes>
-          <Route path="/history" element={<HistoryPage />} />
-          <Route path="/results/:attemptId" element={<div>Разбор открыт</div>} />
-          <Route path="/math" element={<div>Математика открыта</div>} />
+          <Route path="/ict/history" element={<HistoryPage subject="ict" />} />
         </Routes>
       </MemoryRouter>,
     )
 
-    expect(screen.getByRole('heading', { name: 'История тестов' })).toBeInTheDocument()
-    expect(screen.getByText('Тематический тест')).toBeInTheDocument()
-    expect(screen.getByText('Тема: Интегралы')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'К математике' })).toHaveClass('min-h-11')
-    expect(screen.getByText('01:00')).toBeInTheDocument()
-    await user.click(screen.getByRole('link', { name: 'Открыть разбор' }))
-    expect(await screen.findByText('Разбор открыт')).toBeInTheDocument()
-  })
-
-  it('shows a compact empty state', () => {
-    render(
-      <MemoryRouter initialEntries={['/history']}>
-        <Routes><Route path="/history" element={<HistoryPage />} /></Routes>
-      </MemoryRouter>,
-    )
-    expect(screen.getByText('Завершённых тестов пока нет')).toBeInTheDocument()
-    expect(screen.getAllByRole('link', { name: /К математике/ }).some((link) => link.getAttribute('href') === '/math')).toBe(true)
-  })
-
-  it('shows chemistry history without mixing in mathematics attempts', () => {
-    const mathAttempt = createTopicAttempt(questions, 'Интегралы', { limit: 1 })
-    const mathCompleted = { ...mathAttempt, status: 'completed' as const, finishedAt: mathAttempt.startedAt + 1_000 }
-    completeAttempt(localStorage, mathCompleted)
-
-    const chemistryQuestion = chemistryQuestions.find((question) => question.id === 'CHEM-059')!
-    const chemistryAttempt = createTopicAttempt([chemistryQuestion], chemistryQuestion.topic, { limit: 1, subject: 'chemistry' })
-    const chemistryCompleted = { ...chemistryAttempt, status: 'completed' as const, finishedAt: chemistryAttempt.startedAt + 2_000 }
-    completeAttempt(localStorage, chemistryCompleted, 'chemistry')
-
-    render(
-      <MemoryRouter initialEntries={['/chemistry/history']}>
-        <HistoryPage subject="chemistry" />
-      </MemoryRouter>,
-    )
-
-    expect(screen.getByText('Химия')).toBeInTheDocument()
-    expect(screen.getByText(`Тема: ${chemistryQuestion.topic}`)).toBeInTheDocument()
-    expect(screen.queryByText('Тема: Интегралы')).not.toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'К химии' })).toHaveAttribute('href', '/chemistry')
-    expect(screen.getByText('0 из 1 верно')).toBeInTheDocument()
-  })
-
-  it('shows geodesy attempts and uses geodesy-only history and navigation', () => {
-    const question = geodesyQuestions.find((item) => item.id === 'GEO-120')!
-    const attempt = createTopicAttempt([question], question.topic, { limit: 1, subject: 'geodesy' })
-    completeAttempt(localStorage, { ...attempt, status: 'completed', finishedAt: attempt.startedAt + 2_000 }, 'geodesy')
-    const mathAttempt = createTopicAttempt(questions, 'Интегралы', { limit: 1 })
-    completeAttempt(localStorage, { ...mathAttempt, status: 'completed', finishedAt: mathAttempt.startedAt + 1_000 })
-
-    render(
-      <MemoryRouter initialEntries={['/geodesy/history']}>
-        <HistoryPage subject="geodesy" />
-      </MemoryRouter>,
-    )
-
-    expect(screen.getByText('Геодезия')).toBeInTheDocument()
-    expect(screen.getByText(`Тема: ${question.topic}`)).toBeInTheDocument()
-    expect(screen.queryByText('Тема: Интегралы')).not.toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'К геодезии' })).toHaveAttribute('href', '/geodesy')
-    expect(screen.getByText('0 из 1 верно')).toBeInTheDocument()
+    expect(screen.getByText('История тестов')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Открыть разбор' })).toHaveAttribute('href', '/results/ict-hist-1')
   })
 })

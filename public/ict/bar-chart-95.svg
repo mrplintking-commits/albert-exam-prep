@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250">
+  <rect width="460" height="250" fill="#ffffff" rx="8"/>
+  <text x="240" y="24" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#111827">Sales by shop, 2026 (million tenge)</text>
+  <!-- Axes -->
+  <line x1="65" y1="40" x2="65" y2="205" stroke="#374151" stroke-width="1.4"/>
+  <line x1="65" y1="205" x2="430" y2="205" stroke="#374151" stroke-width="1.4"/>
+  <!-- Y ticks: 96, 98, 100, 102, 104, 106, 108 -->
+  <g font-family="sans-serif" font-size="11" fill="#374151" text-anchor="end">
+    <text x="58" y="45">108</text>
+    <text x="58" y="70">106</text>
+    <text x="58" y="95">104</text>
+    <text x="58" y="120">102</text>
+    <text x="58" y="145">100</text>
+    <text x="58" y="170">98</text>
+    <text x="58" y="195">96</text>
+  </g>
+  <text x="20" y="125" transform="rotate(-90 20 125)" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#374151">Sales, million tenge</text>
+  <!-- Bars: scale 95 at y=205, 108 at y=42.5 -> 12.5px per unit -->
+  <g fill="#8b1d2c">
+    <rect x="92" y="55" width="54" height="150"/>
+    <rect x="178" y="92.5" width="54" height="112.5"/>
+    <rect x="264" y="130" width="54" height="75"/>
+    <rect x="350" y="167.5" width="54" height="37.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="11" font-weight="600" fill="#111827" text-anchor="middle">
+    <text x="119" y="50">107</text>
+    <text x="205" y="87.5">104</text>
+    <text x="291" y="125">101</text>
+    <text x="377" y="162.5">98</text>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">
+    <text x="119" y="222">Shop D</text>
+    <text x="205" y="222">Shop C</text>
+    <text x="291" y="222">Shop B</text>
+    <text x="377" y="222">Shop A</text>
+    <text x="248" y="241">Shop</text>
+  </g>
+</svg>

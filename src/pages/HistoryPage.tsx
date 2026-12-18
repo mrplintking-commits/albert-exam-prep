@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { getQuestionMapForSubject } from '../data/questions'
 import { gradeAttempt } from '../domain/attempts'
 import { loadState } from '../domain/storage'
+import { DEFAULT_SUBJECT, getSubjectMeta } from '../domain/subjects'
 import { getDisplayTopic } from '../domain/topics'
 import type { Subject } from '../domain/types'
 
@@ -15,11 +16,12 @@ function formatDate(timestamp: number): string {
   return new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(timestamp))
 }
 
-export function HistoryPage({ subject = 'math' }: { subject?: Subject }) {
+export function HistoryPage({ subject = DEFAULT_SUBJECT }: { subject?: Subject }) {
   const history = loadState(window.localStorage, subject).history
-  const title = subject === 'chemistry' ? 'Химия' : subject === 'geodesy' ? 'Геодезия' : 'Математика'
-  const subjectCase = subject === 'chemistry' ? 'химии' : subject === 'geodesy' ? 'геодезии' : 'математике'
-  const subjectPath = subject === 'chemistry' ? '/chemistry' : subject === 'geodesy' ? '/geodesy' : '/math'
+  const meta = getSubjectMeta(subject)
+  const title = meta.title
+  const subjectCase = meta.dativeTitle
+  const subjectPath = meta.path
   const questionsById = getQuestionMapForSubject(subject)
 
   return (

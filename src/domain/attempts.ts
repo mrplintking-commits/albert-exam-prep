@@ -1,10 +1,38 @@
 import { getDisplayTopic, getStoredTopic } from './topics'
 import { groupQuestionsByFamily } from './questions'
-import type { Attempt, AttemptSummary, Question, Subject } from './types'
+import { DEFAULT_SUBJECT, getSubjectMeta } from './subjects'
+import type { Attempt, AttemptAnswer, AttemptSummary, Question, Subject } from './types'
 
-const EXAM_QUESTION_COUNT = 30
+export function getCorrectIndices(question: Question): number[] {
+  if (Array.isArray(question.correct_indices) && question.correct_indices.length > 0) {
+    return [...question.correct_indices].sort((a, b) => a - b)
+  }
+  return [question.correct_index]
+}
+
+export function isMultiChoiceQuestion(question: Question): boolean {
+  return getCorrectIndices(question).length > 1
+}
+
+export function isAnswerProvided(answer: AttemptAnswer | undefined): boolean {
+  if (Array.isArray(answer)) return answer.length > 0
+  return answer !== null && answer !== undefined
+}
+
+export function isAnswerCorrect(question: Question, answer: AttemptAnswer | undefined): boolean {
+  const expected = getCorrectIndices(question)
+  if (expected.length > 1) {
+    if (!Array.isArray(answer) || answer.length !== expected.length) return false
+    const sorted = [...answer].sort((a, b) => a - b)
+    return expected.every((value, index) => sorted[index] === value)
+  }
+  if (Array.isArray(answer)) {
+    return answer.length === 1 && answer[0] === expected[0]
+  }
+  return answer === expected[0]
+}
+
 const TOPIC_QUESTION_COUNT = 10
-const EXAM_DURATION_MS = 45 * 60 * 1_000
 
 interface AttemptOptions {
   subject?: Subject
@@ -50,9 +78,12 @@ function buildAttempt(
     shuffle(question.options.map((_, index) => index), random),
   ]))
 
+  const subject = options.subject ?? DEFAULT_SUBJECT
+  const examDurationMs = getSubjectMeta(subject).examDurationMinutes * 60 * 1_000
+
   return {
     id: options.idFactory?.() ?? createId(),
-    subject: options.subject ?? 'math',
+    subject,
     mode,
     title,
     topic,
@@ -61,7 +92,7 @@ function buildAttempt(
     answers: Object.fromEntries(questionIds.map((id) => [id, null])),
     currentIndex: 0,
     startedAt: now,
-    endsAt: mode === 'exam' ? now + EXAM_DURATION_MS : null,
+    endsAt: mode === 'exam' ? now + examDurationMs : null,
     finishedAt: null,
     hintsUsed: [],
     status: 'active',
@@ -69,7 +100,8 @@ function buildAttempt(
 }
 
 export function createExamAttempt(questions: Question[], options: AttemptOptions = {}): Attempt {
-  const count = options.limit ?? EXAM_QUESTION_COUNT
+  const subject = options.subject ?? DEFAULT_SUBJECT
+  const count = options.limit ?? getSubjectMeta(subject).examQuestionCount
   const families = groupQuestionsByFamily(questions)
   if (families.size < count) throw new Error(`Для пробного экзамена нужно не менее ${count} семейств`)
 
@@ -81,15 +113,23 @@ export function createExamAttempt(questions: Question[], options: AttemptOptions
   return buildAttempt(selected, 'exam', 'Пробный экзамен', null, options)
 }
 
+export function createVariantAttempt(
+  questions: Question[],
+  variant: number,
+  title: string,
+  options: AttemptOptions = {},
+): Attempt {
+  const selected = questions.filter((question) => question.variant === variant)
+  if (selected.length === 0) throw new Error(`В варианте «${title}» нет заданий`)
+  return buildAttempt(selected, 'exam', title, null, options)
+}
+
 export function createTopicAttempt(questions: Question[], topic: string, options: AttemptOptions = {}): Attempt {
   const requestedCount = options.limit ?? TOPIC_QUESTION_COUNT
-  const storedTopic = getStoredTopic(topic, options.subject ?? 'math')
+  const storedTopic = getStoredTopic(topic, options.subject ?? DEFAULT_SUBJECT)
   const matching = questions.filter((question) => question.topic === storedTopic)
   const families = groupQuestionsByFamily(matching)
-  // Topic quizzes use up to ten distinct source questions. Duplicate families
-  // are filtered for exams, where the user asked not to see semantic repeats.
-  // A small topic may therefore repeat a family, but never a question ID.
-  const count = options.subject === 'geodesy' ? Math.min(requestedCount, matching.length) : requestedCount
+  const count = Math.min(requestedCount, matching.length)
   if (count < 1 || matching.length < count) throw new Error(`В теме «${getDisplayTopic(storedTopic)}» меньше ${count} заданий`)
 
   const random = options.random ?? Math.random
@@ -109,7 +149,10 @@ export function createTopicAttempt(questions: Question[], topic: string, options
 export function createRetryAttempt(previous: Attempt, questions: Question[], options: AttemptOptions = {}): Attempt | null {
   const byId = new Map(questions.map((question) => [question.id, question]))
   const missed = previous.questionIds
-    .filter((id) => previous.answers[id] == null || previous.answers[id] !== byId.get(id)?.correct_index)
+    .filter((id) => {
+      const question = byId.get(id)
+      return !question || !isAnswerProvided(previous.answers[id]) || !isAnswerCorrect(question, previous.answers[id])
+    })
     .map((id) => byId.get(id))
     .filter((question): question is Question => question !== undefined)
 
@@ -126,10 +169,10 @@ export function gradeAttempt(attempt: Attempt, questionsById: Map<string, Questi
   for (const id of attempt.questionIds) {
     const question = questionsById.get(id)
     const answer = attempt.answers[id]
-    if (answer == null) {
+    if (!isAnswerProvided(answer)) {
       skipped += 1
       missedQuestionIds.push(id)
-    } else if (question && answer === question.correct_index) {
+    } else if (question && isAnswerCorrect(question, answer)) {
       correct += 1
     } else {
       missedQuestionIds.push(id)
@@ -164,6 +207,23 @@ export function setAnswer(attempt: Attempt, questionId: string, originalOptionIn
     throw new RangeError(`Индекс ответа должен быть от 0 до ${optionCount - 1}`)
   }
   return { ...attempt, answers: { ...attempt.answers, [questionId]: originalOptionIndex } }
+}
+
+export function toggleMultiAnswer(attempt: Attempt, questionId: string, originalOptionIndex: number): Attempt {
+  if (!attempt.questionIds.includes(questionId)) throw new Error('Задание не входит в эту попытку')
+  const optionCount = attempt.optionOrders[questionId]?.length ?? 0
+  if (!Number.isInteger(originalOptionIndex) || originalOptionIndex < 0 || originalOptionIndex >= optionCount) {
+    throw new RangeError(`Индекс ответа должен быть от 0 до ${optionCount - 1}`)
+  }
+  const current = attempt.answers[questionId]
+  const currentList = Array.isArray(current) ? current : current !== null && current !== undefined ? [current] : []
+  const nextList = currentList.includes(originalOptionIndex)
+    ? currentList.filter((item) => item !== originalOptionIndex)
+    : [...currentList, originalOptionIndex].sort((a, b) => a - b)
+  return {
+    ...attempt,
+    answers: { ...attempt.answers, [questionId]: nextList.length > 0 ? nextList : null },
+  }
 }
 
 export function setCurrentQuestion(attempt: Attempt, index: number): Attempt {

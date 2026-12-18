@@ -1,21 +1,20 @@
 import type { Attempt, PersistedState, Subject, Theme } from './types'
+import { DEFAULT_SUBJECT, getSubjectMeta } from './subjects'
 import { trackAttemptCompleted } from '../analytics'
 
-export const STORAGE_KEY = 'exam-prep:state:v1'
-export const CHEMISTRY_STORAGE_KEY = 'exam-prep:chemistry:state:v1'
-export const GEODESY_STORAGE_KEY = 'exam-prep:geodesy:state:v1'
+export const STORAGE_KEY = getSubjectMeta('ict').storageKey
+export const INFSEC_STORAGE_KEY = getSubjectMeta('infsec').storageKey
+export const CALCULUS_STORAGE_KEY = getSubjectMeta('calculus').storageKey
 
-export function getStorageKeyForSubject(subject: Subject = 'math'): string {
-  if (subject === 'chemistry') return CHEMISTRY_STORAGE_KEY
-  if (subject === 'geodesy') return GEODESY_STORAGE_KEY
-  return STORAGE_KEY
+export function getStorageKeyForSubject(subject: Subject = DEFAULT_SUBJECT): string {
+  return getSubjectMeta(subject).storageKey
 }
 
 export function createEmptyState(): PersistedState {
   return { version: 1, theme: 'light', activeAttempt: null, history: [] }
 }
 
-function isAttempt(value: unknown, subject: Subject = 'math'): value is Attempt {
+function isAttempt(value: unknown, subject: Subject = DEFAULT_SUBJECT): value is Attempt {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) return false
   const attempt = value as Partial<Attempt>
   if (typeof attempt.id !== 'string' || !attempt.id
@@ -42,24 +41,30 @@ function isAttempt(value: unknown, subject: Subject = 'math'): value is Attempt 
   return attempt.questionIds.every((id) => {
     const order = attempt.optionOrders![id]
     const answer = attempt.answers![id]
-    return Array.isArray(order)
-      && (order.length === 3 || order.length === 4)
+    const validOrder = Array.isArray(order)
+      && order.length >= 2 && order.length <= 8
       && order.every((index) => Number.isInteger(index) && index >= 0 && index < order.length)
       && new Set(order).size === order.length
-      && (answer === null || (Number.isInteger(answer) && answer! >= 0 && answer! < order.length))
+    if (!validOrder) return false
+    if (answer === null) return true
+    if (Array.isArray(answer)) {
+      return answer.every((index) => Number.isInteger(index) && index >= 0 && index < order.length)
+        && new Set(answer).size === answer.length
+    }
+    return Number.isInteger(answer) && answer >= 0 && answer < order.length
   })
 }
 
 function stateForSubject(storage: Storage, subject: Subject): PersistedState {
   const state = createEmptyState()
-  return subject === 'math' ? state : { ...state, theme: loadState(storage, 'math').theme }
+  return subject === DEFAULT_SUBJECT ? state : { ...state, theme: loadState(storage, DEFAULT_SUBJECT).theme }
 }
 
 function withSubject(attempt: Attempt, subject: Subject): Attempt {
   return { ...attempt, subject: attempt.subject ?? subject }
 }
 
-export function loadState(storage: Storage, subject: Subject = 'math'): PersistedState {
+export function loadState(storage: Storage, subject: Subject = DEFAULT_SUBJECT): PersistedState {
   try {
     const raw = storage.getItem(getStorageKeyForSubject(subject))
     if (!raw) return stateForSubject(storage, subject)
@@ -70,7 +75,7 @@ export function loadState(storage: Storage, subject: Subject = 'math'): Persiste
 
     return {
       version: 1,
-      theme: subject === 'math' ? value.theme === 'dark' ? 'dark' : 'light' : loadState(storage, 'math').theme,
+      theme: subject === DEFAULT_SUBJECT ? value.theme === 'dark' ? 'dark' : 'light' : loadState(storage, DEFAULT_SUBJECT).theme,
       activeAttempt: isAttempt(value.activeAttempt, subject) && value.activeAttempt.status === 'active'
         ? withSubject(value.activeAttempt, subject)
         : null,
@@ -83,9 +88,9 @@ export function loadState(storage: Storage, subject: Subject = 'math'): Persiste
   }
 }
 
-export function saveState(storage: Storage, state: PersistedState, subject: Subject = 'math'): boolean {
+export function saveState(storage: Storage, state: PersistedState, subject: Subject = DEFAULT_SUBJECT): boolean {
   try {
-    const theme = subject === 'math' ? state.theme : loadState(storage, 'math').theme
+    const theme = subject === DEFAULT_SUBJECT ? state.theme : loadState(storage, DEFAULT_SUBJECT).theme
     const value = {
       ...state,
       theme,
@@ -99,14 +104,14 @@ export function saveState(storage: Storage, state: PersistedState, subject: Subj
   }
 }
 
-export function saveActiveAttempt(storage: Storage, attempt: Attempt, subject: Subject = attempt.subject ?? 'math'): boolean {
+export function saveActiveAttempt(storage: Storage, attempt: Attempt, subject: Subject = attempt.subject ?? DEFAULT_SUBJECT): boolean {
   if (attempt.subject && attempt.subject !== subject) return false
   const state = loadState(storage, subject)
   if (attempt.status !== 'active' || (state.activeAttempt && state.activeAttempt.id !== attempt.id)) return false
   return saveState(storage, { ...state, activeAttempt: withSubject(attempt, subject) }, subject)
 }
 
-export function updateActiveAttempt(storage: Storage, attemptId: string, update: (latest: Attempt) => Attempt, subject: Subject = 'math'): { attempt: Attempt; saved: boolean } | null {
+export function updateActiveAttempt(storage: Storage, attemptId: string, update: (latest: Attempt) => Attempt, subject: Subject = DEFAULT_SUBJECT): { attempt: Attempt; saved: boolean } | null {
   const state = loadState(storage, subject)
   const active = state.activeAttempt
   if (!active || active.id !== attemptId || active.status !== 'active') return null
@@ -115,32 +120,34 @@ export function updateActiveAttempt(storage: Storage, attemptId: string, update:
   return { attempt: nextAttempt, saved: saveState(storage, { ...state, activeAttempt: nextAttempt }, subject) }
 }
 
-export function loadActiveAttempt(storage: Storage, subject: Subject = 'math'): Attempt | null {
+export function loadActiveAttempt(storage: Storage, subject: Subject = DEFAULT_SUBJECT): Attempt | null {
   return loadState(storage, subject).activeAttempt
 }
 
-export function clearActiveAttempt(storage: Storage, attemptId: string, subject: Subject = 'math'): boolean {
+export function completeAttempt(storage: Storage, completed: Attempt, subject: Subject = completed.subject ?? DEFAULT_SUBJECT): PersistedState {
   const state = loadState(storage, subject)
-  if (state.activeAttempt?.id !== attemptId) return true
-  return saveState(storage, { ...state, activeAttempt: null }, subject)
-}
-
-export function saveTheme(storage: Storage, theme: Theme): boolean {
-  const state = loadState(storage)
-  return saveState(storage, { ...state, theme })
-}
-
-export function completeAttempt(storage: Storage, attempt: Attempt, subject: Subject = attempt.subject ?? 'math'): PersistedState {
-  const state = loadState(storage, subject)
-  const alreadySaved = state.history.some((item) => item.id === attempt.id)
-  if (alreadySaved || (state.activeAttempt && state.activeAttempt.id !== attempt.id)) return state
-  const completed = state.activeAttempt?.id === attempt.id
-    ? { ...state.activeAttempt, status: 'completed' as const, finishedAt: attempt.finishedAt }
-    : { ...attempt, status: 'completed' as const }
-  const history = [completed, ...state.history]
-  const activeAttempt = null
-  const next = { ...state, activeAttempt, history }
-  if (!saveState(storage, next, subject)) return state
-  trackAttemptCompleted(completed)
+  const exists = state.history.some((item) => item.id === completed.id)
+  const normalized = withSubject({ ...completed, status: 'completed', finishedAt: completed.finishedAt ?? Date.now() }, subject)
+  const next: PersistedState = {
+    ...state,
+    activeAttempt: state.activeAttempt?.id === completed.id ? null : state.activeAttempt,
+    history: exists ? state.history : [normalized, ...state.history],
+  }
+  const saved = saveState(storage, next, subject)
+  if (!saved) return state
+  if (!exists) trackAttemptCompleted(normalized)
   return next
+}
+
+export function clearActiveAttempt(storage: Storage, attemptId?: string, subject: Subject = DEFAULT_SUBJECT): PersistedState {
+  const state = loadState(storage, subject)
+  if (attemptId && state.activeAttempt?.id !== attemptId) return state
+  const next = { ...state, activeAttempt: null }
+  return saveState(storage, next, subject) ? next : state
+}
+
+export function saveTheme(storage: Storage, theme: Theme): PersistedState {
+  const state = loadState(storage, DEFAULT_SUBJECT)
+  const next = { ...state, theme }
+  return saveState(storage, next, DEFAULT_SUBJECT) ? next : state
 }

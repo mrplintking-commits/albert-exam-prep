@@ -59,6 +59,66 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .math-inline { max-width: 100%; overflow-x: hidden; overflow-y: hidden; vertical-align: middle; }
 .math-scroll .katex-display { margin: 0.6rem 0; text-align: left; }
 .math-prose { white-space: pre-wrap; overflow-wrap: anywhere; }
+.math-inline-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+  background: rgba(40, 100, 220, 0.08);
+  border: 1px solid var(--line);
+}
+.dark .math-inline-code {
+  background: rgba(117, 162, 255, 0.14);
+}
+.math-code-block {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  white-space: pre;
+}
+.math-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.math-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.math-table th,
+.math-table td {
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  text-align: left;
+}
+.math-table th:last-child,
+.math-table td:last-child { border-right: none; }
+.math-table tbody tr:last-child td { border-bottom: none; }
+.math-table th {
+  background: var(--surface-soft);
+  font-weight: 600;
+}
+.question-diagram {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.85rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  padding: 0.5rem;
+}
 .math-error { color: var(--red); font-size: 0.9em; }
 .quiz-bottom-space { padding-bottom: 108px; }
 

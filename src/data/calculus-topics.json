@@ -1,0 +1,37 @@
+[
+  {
+    "id": "calc-1",
+    "label": "Sets & Functions",
+    "storedTopic": "Sets & Functions",
+    "description": "Элементы множеств, неравенства, ограниченность и область значений функций.",
+    "questionCount": 12
+  },
+  {
+    "id": "calc-2",
+    "label": "Limits",
+    "storedTopic": "Limits",
+    "description": "Пределы последовательностей, разности дробей, рациональные и замечательные пределы.",
+    "questionCount": 18
+  },
+  {
+    "id": "calc-3",
+    "label": "Derivatives",
+    "storedTopic": "Derivatives",
+    "description": "Правила дифференцирования, производная сложной функции и значение производной в точке.",
+    "questionCount": 12
+  },
+  {
+    "id": "calc-4",
+    "label": "Function Analysis & Extrema",
+    "storedTopic": "Function Analysis & Extrema",
+    "description": "Интервалы возрастания и убывания, экстремумы и точки перегиба.",
+    "questionCount": 12
+  },
+  {
+    "id": "calc-5",
+    "label": "Integrals & Differential Equations",
+    "storedTopic": "Integrals & Differential Equations",
+    "description": "Метод замены, свойства интегралов, простейшие дроби и дифференциальные уравнения.",
+    "questionCount": 21
+  }
+]

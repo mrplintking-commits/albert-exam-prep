@@ -6,9 +6,9 @@ import type { Attempt } from './types'
 vi.mock('../analytics', () => ({ trackAttemptCompleted: vi.fn() }))
 
 const attempt: Attempt = {
-  id: 'local-attempt', subject: 'chemistry', mode: 'topic', title: 'Тест', topic: null,
-  questionIds: ['CHEM-001'], optionOrders: { 'CHEM-001': [0, 1, 2] },
-  answers: { 'CHEM-001': 0 }, currentIndex: 0, startedAt: 1, endsAt: null,
+  id: 'local-attempt', subject: 'ict', mode: 'topic', title: 'Тест', topic: null,
+  questionIds: ['ICT-001'], optionOrders: { 'ICT-001': [0, 1, 2, 3, 4] },
+  answers: { 'ICT-001': 0 }, currentIndex: 0, startedAt: 1, endsAt: null,
   finishedAt: null, hintsUsed: [], status: 'active',
 }
 

@@ -6,15 +6,16 @@ import { HintPanel } from '../components/HintPanel'
 import { MathContent } from '../components/MathContent'
 import { QuestionNavigator } from '../components/QuestionNavigator'
 import { completeAttempt, getStorageKeyForSubject, loadState, updateActiveAttempt } from '../domain/storage'
+import { DEFAULT_SUBJECT, getSubjectMeta, SUBJECTS } from '../domain/subjects'
 import { getDisplayTopic } from '../domain/topics'
-import { isAttemptExpired, recordHintUse, setAnswer, setCurrentQuestion } from '../domain/attempts'
-import type { Attempt, Subject } from '../domain/types'
+import { getCorrectIndices, isAnswerProvided, isAttemptExpired, isMultiChoiceQuestion, recordHintUse, setAnswer, setCurrentQuestion, toggleMultiAnswer } from '../domain/attempts'
+import type { Attempt } from '../domain/types'
 import { getQuestionMapForSubject } from '../data/questions'
 import { getHintPresentation } from '../domain/hint-policy'
 
 function findAttempt(attemptId: string | undefined): Attempt | null {
   if (!attemptId) return null
-  for (const subject of ['math', 'chemistry', 'geodesy'] satisfies Subject[]) {
+  for (const subject of SUBJECTS) {
     const state = loadState(window.localStorage, subject)
     if (state.activeAttempt?.id === attemptId) return state.activeAttempt
     const completed = state.history.find((attempt) => attempt.id === attemptId)
@@ -86,8 +87,8 @@ export function QuizPage() {
 
   useEffect(() => {
     const syncFromAnotherTab = (event: StorageEvent) => {
-      if (event.key !== null && event.key !== getStorageKeyForSubject(attempt?.subject ?? 'math')) return
-      const subject = attempt?.subject ?? 'math'
+      if (event.key !== null && event.key !== getStorageKeyForSubject(attempt?.subject ?? DEFAULT_SUBJECT)) return
+      const subject = attempt?.subject ?? DEFAULT_SUBJECT
       const state = loadState(window.localStorage, subject)
       const latest = state.activeAttempt?.id === attempt?.id
         ? state.activeAttempt
@@ -99,12 +100,12 @@ export function QuizPage() {
   }, [attempt?.id, attempt?.subject])
 
   const currentQuestionId = attempt?.questionIds[attempt.currentIndex]
-  const questionMap = getQuestionMapForSubject(attempt?.subject ?? 'math')
+  const questionMap = getQuestionMapForSubject(attempt?.subject ?? DEFAULT_SUBJECT)
   const question = currentQuestionId ? questionMap.get(currentQuestionId) : undefined
-  const answeredCount = attempt?.questionIds.filter((id) => attempt.answers[id] !== null && attempt.answers[id] !== undefined).length ?? 0
+  const answeredCount = attempt?.questionIds.filter((id) => isAnswerProvided(attempt.answers[id])).length ?? 0
   const unansweredCount = (attempt?.questionIds.length ?? 0) - answeredCount
   const optionOrder = currentQuestionId ? attempt?.optionOrders[currentQuestionId] ?? question?.options.map((_, index) => index) ?? [] : []
-  const displayTitle = attempt?.topic ? getDisplayTopic(attempt.topic) : attempt?.subject === 'chemistry' ? 'Химия' : attempt?.subject === 'geodesy' ? 'Геодезия' : 'Математика'
+  const displayTitle = attempt?.topic ? getDisplayTopic(attempt.topic) : getSubjectMeta(attempt?.subject ?? DEFAULT_SUBJECT).title
   const progress = attempt ? (answeredCount / attempt.questionIds.length) * 100 : 0
   const remaining = attempt?.endsAt === null || !attempt ? null : attempt.endsAt - now
 
@@ -129,8 +130,12 @@ export function QuizPage() {
   }
 
   const chooseAnswer = (originalIndex: number) => {
-    if (!attempt || !currentQuestionId) return
-    changeAttempt((current) => setAnswer(current, currentQuestionId, originalIndex))
+    if (!attempt || !currentQuestionId || !question) return
+    if (isMultiChoiceQuestion(question)) {
+      changeAttempt((current) => toggleMultiAnswer(current, currentQuestionId, originalIndex))
+    } else {
+      changeAttempt((current) => setAnswer(current, currentQuestionId, originalIndex))
+    }
   }
 
   const moveTo = (index: number) => {
@@ -220,10 +225,24 @@ export function QuizPage() {
           <h2 id="question-heading" className="mb-4 text-lg font-semibold leading-7 sm:text-xl">Задание {attempt.currentIndex + 1}</h2>
           <div className="mb-6 rounded-xl bg-[var(--surface-soft)] p-4 text-base leading-7 sm:p-5">
             <MathContent content={question.question} />
+            {question.image && <img className="question-diagram" src={question.image} alt="Иллюстрация к заданию" />}
           </div>
+          {isMultiChoiceQuestion(question) && (() => {
+            const requiredCount = getCorrectIndices(question).length
+            const rawAnswer = attempt.answers[currentQuestionId]
+            const selectedCount = Array.isArray(rawAnswer) ? rawAnswer.length : rawAnswer != null ? 1 : 0
+            return (
+              <p className="mb-3 text-xs font-semibold text-blue-700 dark:text-blue-300">
+                Несколько вариантов ответа · Выберите {requiredCount} (выбрано {selectedCount} из {requiredCount})
+              </p>
+            )
+          })()}
           <div className="space-y-3" role="group" aria-label="Варианты ответа">
             {optionOrder.map((originalIndex, displayIndex) => {
-              const selected = attempt.answers[currentQuestionId] === originalIndex
+              const rawAnswer = attempt.answers[currentQuestionId]
+              const selected = Array.isArray(rawAnswer)
+                ? rawAnswer.includes(originalIndex)
+                : rawAnswer === originalIndex
               const letter = String.fromCharCode(65 + displayIndex)
               return (
                 <button

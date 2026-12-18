@@ -1,0 +1,3326 @@
+[
+  {
+    "id": "INFSEC-001",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "The employees in a company receive an email stating that the account password will expire immediately and requires a password reset within 5 minutes. Which statement would classify this email?",
+    "options": [
+      "It is a DDoS attack.",
+      "It is an impersonation attack.",
+      "It is a hoax.",
+      "It is a piggy-back attack."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.2.7\nSocial engineering uses several different tactics to gain information from victims.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-002",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What type of attack targets an SQL database using the input field of a user?",
+    "options": [
+      "XML injection",
+      "buffer overflow",
+      "Cross-site scripting",
+      "SQL injection"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.5.3\nA criminal can insert a malicious SQL statement in an entry field on a website where the system does not filter the user input correctly.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-003",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A cyber criminal sends a series of maliciously formatted packets to the database server. The server cannot parse the packets and the event causes the server to crash. What is the type of attack the cyber criminal launches?",
+    "options": [
+      "SQL injection",
+      "packet Injection",
+      "man-in-the-middle",
+      "DoS"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.3.4\nA cybersecurity specialist needs to be familiar with the characteristics of the different types of malware and attacks that threaten an organization.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-004",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What three best practices can help defend against social engineering attacks? (Choose three.)",
+    "options": [
+      "Resist the urge to click on enticing web links.",
+      "Add more security guards.",
+      "Deploy well-designed firewall appliances.",
+      "Educate employees regarding policies.",
+      "Enable a policy that states that the IT department should supply information over the phone only to managers.",
+      "Do not provide password resets in a chat window."
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      3,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 1.2.11\nA cybersecurity specialist must be aware of the technologies and measures that are used as countermeasures to protect the organization from threats and vulnerabilities.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-005",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What is the first line of defense to protect a device from improper access control?",
+    "options": [
+      "end user license agreement (EULA)",
+      "encryption",
+      "passwords",
+      "shredding"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.1.5\nImproper access control is a common data loss vector. Passwords are the first line of defense because stolen or weak passwords provide a threat actor access to machines and data on the network.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-006",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A security service company is conducting an audit in several risk areas within a major corporate client. What attack or data loss vector term would be used to describe providing access to corporate data by gaining access to stolen or weak passwords?",
+    "options": [
+      "an internal threat",
+      "hard copy",
+      "improper access control",
+      "unencrypted devices"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.1.5\nImproper access control allows the exploitation of stolen or weak passwords to gain access to corporate data.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-007",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A social media site is describing a security breach in a sensitive branch of a national bank. In the post, it refers to a vulnerability. What statement describes that term?",
+    "options": [
+      "The likelihood that a particular threat will exploit a vulnerability of an asset and result in an undesirable consequence.",
+      "A weakness in a system or its design that could be exploited by a threat.",
+      "The actions that are taken to protect assets by mitigating a threat or reducing risk.",
+      "The potential damage to the organization that is caused by the threat."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.1\nReview terms and descriptions from module 2.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-008",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which three IPv4 header fields have no equivalent in an IPv6 header? (Choose three.)",
+    "options": [
+      "TTL",
+      "fragment offset",
+      "version",
+      "identification",
+      "protocol",
+      "flag"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 3.1.4\nUnlike IPv4, IPv6 routers do not perform fragmentation. Therefore, all three fields supporting fragmentation in the IPv4 header are removed and have no equivalent in the IPv6 header. These three fields are fragment offset, flag, and identification. IPv6 does support host packet fragmentation through the use of extension headers, which are not part of the IPv6 header.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-009",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What kind of ICMP message can be used by threat actors to create a man-in-the-middle attack?",
+    "options": [
+      "ICMP redirects",
+      "ICMP unreachable",
+      "ICMP echo request",
+      "ICMP mask reply"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.2\nCommon ICMP messages of interest to threat actors include the following:\n* ICMP echo request and echo reply: used to perform host verification and DoS attacks\n* ICMP unreachable: used to perform network reconnaissance and scanning attacks\n* ICMP mask reply: used to map an internal IP network\n* ICMP redirects: used to lure a target host into sending all traffic through a compromised device and create a man-in-the-middle attack\n* ICMP router discovery: used to inject bogus route entries into the routing table of a target host",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-010",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which term describes a field in the IPv4 packet header used to detect corruption in the IPv4 header?",
+    "options": [
+      "version",
+      "header checksum",
+      "protocol",
+      "destination IPv4 address"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.1.2\nThe header checksum is used to determine if any errors have been introduced during transmission.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-011",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which type of network attack involves randomly opening many Telnet requests to a router and results in a valid network administrator not being able to access the device?",
+    "options": [
+      "man-in-the-middle",
+      "spoofing",
+      "SYN flooding",
+      "DNS poisoning"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.3.3\nThe TCP SYN Flood attack exploits the TCP three-way handshake. The threat actor continually sends TCP SYN session request packets with a randomly spoofed source IP address to an intended target. The target device replies with a TCP SYN-ACK packet to the spoofed IP address and waits for a TCP ACK packet. Those responses never arrive. Eventually the target host is overwhelmed with half-open TCP connections and denies TCP services.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-012",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "How do cybercriminals make use of a malicious iFrame?",
+    "options": [
+      "The attacker embeds malicious content in business appropriate files.",
+      "The iFrame allows the browser to load a web page from another source.",
+      "The attacker redirects traffic to an incorrect DNS server.",
+      "The iFrame allows multiple DNS subdomains to be used."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.2.2\nAn inline frame or iFrame is an HTML element that allows the browser to load a different web page from another source.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-013",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which risk management plan involves discontinuing an activity that creates a risk?",
+    "options": [
+      "risk retention",
+      "risk avoidance",
+      "risk sharing",
+      "risk reduction"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.1\nDuring a risk assessment it may be determined that an activity involves more risk than benefit. In such a situation an organization may decide to avoid the risk altogether by discontinuing the activity. This is known as risk avoidance.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-014",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which security measure is best used to limit the success of a reconnaissance attack from within a campus area network?",
+    "options": [
+      "Implement encryption for sensitive traffic.",
+      "Implement restrictions on the use of ICMP echo-reply messages.",
+      "Implement access lists on the border router.",
+      "Implement a firewall at the edge of the network."
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.4\nThe implementation of an access list may provide extra security by permitting denying a flow of traffic, but it will not provide a direct response to limit the success of the attack. The implementation of a firewall on the network edge may prevent reconnaissance attacks from the Internet, but attacks within the local network are not prevented. By implementing restrictions on the sending of ICMP echo-reply messages within a local network, devices may not respond to ping messages, but port scans are not prevented and clear-text data sent on the network are still vulnerable. The best security measure is to encrypt as much network traffic as possible, both user data and network management traffic.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-015",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What are the two methods that a wireless NIC can use to discover an AP? (Choose two.)",
+    "options": [
+      "sending a multicast frame",
+      "initiating a three-way handshake",
+      "receiving a broadcast beacon frame",
+      "sending an ARP request broadcast",
+      "transmitting a probe request"
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 5.1.6\nTwo methods can be used by a wireless device to discover and register with an access point: passive mode and active mode. In passive mode, the AP sends a broadcast beacon frame that contains the SSID and other wireless settings. In active mode, the wireless device must be manually configured for the SSID, and then the device broadcasts a probe request.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-016",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A network administrator of a small advertising company is configuring WLAN security by using the WPA2 PSK method. Which credential do office users need in order to connect their laptops to the WLAN?",
+    "options": [
+      "the company username and password through Active Directory service",
+      "a user passphrase",
+      "a username and password configured on the AP",
+      "a key that matches the key on the AP"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.3.5\nWhen a WLAN is configured with WPA2 PSK, wireless users must know the pre-shared key to associate and authenticate with the AP.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-017",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which combination of WLAN authentication and encryption is recommended as a best practice for home users?",
+    "options": [
+      "WEP and RC4",
+      "WPA and PSK",
+      "WPA2 and AES",
+      "EAP and AES",
+      "WEP and TKIP"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.3.4\nWPA2 is the Wi-Fi alliance version of 802.11i, the industry standard for authentication. Neither WEP nor WPA possess the level of authentication provided by WPA2. AES aligns with WPA2 as an encryption standard, and is stronger than TKIP or RC4. PSK refers to pre-shared passwords, an authentication method that can be used by either WPA or WPA2. EAP is intended for use with enterprise networks which use a RADIUS server.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-018",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A user calls the help desk complaining that the password to access the wireless network has changed without warning. The user is allowed to change the password, but an hour later, the same thing occurs. What might be happening in this situation?",
+    "options": [
+      "rogue access point",
+      "user laptop",
+      "user error",
+      "password policy",
+      "weak password"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.4.3\nMan-in-the-middle attacks are a threat that results in lost credentials and data. These type of attacks can occur for different reasons including traffic sniffing.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-019",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which statement describes one of the rules that govern interface behavior in the context of implementing a zone-based policy firewall configuration?",
+    "options": [
+      "An administrator can assign interfaces to zones, regardless of whether the zone has been configured.",
+      "An administrator can assign an interface to multiple security zones.",
+      "By default, traffic is allowed to flow between a zone member interface and any interface that is not a zone member.",
+      "By default, traffic is allowed to flow among interfaces that are members of the same zone."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.3\nAn interface can belong to only one zone. Creating a zone is the first step in configuring a zone-based policy firewall. A zone cannot be assigned to an interface if the zone has not been created. Traffic can never flow between an interface that is assigned to a zone and an interface that has not been assigned to a zone.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-020",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What is an IPS signature?",
+    "options": [
+      "It is a security script that is used to detect unknown threats.",
+      "It is the timestamp that is applied to logged security events and alarms.",
+      "It is a set of rules used to detect typical intrusive activity.",
+      "It is the authorization that is required to implement a security policy."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.6\nAn IPS signature uniquely identifies specific malware, protocol anomalies, or malicious traffic. IPS sensors are tuned to look for matching signatures or abnormal traffic patterns. IPS signatures are conceptually similar to the virus.dat file used by virus scanners.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-021",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "Which statement describes a VPN?",
+    "options": [
+      "VPNs use open source virtualization software to create the tunnel through the Internet.",
+      "VPNs use dedicated physical connections to transfer data between remote users.",
+      "VPNs use logical connections to create public networks through the Internet.",
+      "VPNs use virtual connections to create a private network through a public network."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.11\nA VPN is a private network that is created over a public network. Instead of using dedicated physical connections, a VPN uses virtual connections routed through a public network between two network devices.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-022",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What is a function of SNMP?",
+    "options": [
+      "provides statistical analysis on packets flowing through a Cisco router or multilayer switch",
+      "synchronizes the time across all devices on the network",
+      "captures packets entering and exiting the network interface card",
+      "provides a message format for communication between network device managers and agents"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.5\nSNMP is an application layer protocol that allows administrators to manage devices on the network by providing a messaging format for communication between network device managers and agents.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-023",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What does the term vulnerability mean?",
+    "options": [
+      "a weakness that makes a target susceptible to an attack",
+      "a potential threat that a hacker creates",
+      "a known target or victim machine",
+      "a computer that contains sensitive information",
+      "a method of attack to exploit a target"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.1\nA vulnerability is not a threat, but it is a weakness that makes the PC or the software a target for attacks.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-024",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "A disgruntled employee is using Wireshark to discover administrative Telnet usernames and passwords. What type of network attack does this describe?",
+    "options": [
+      "port redirection",
+      "trust exploitation",
+      "denial of service",
+      "reconnaissance"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.4\nWireshark is a free download that allows network packet inspection. Someone using this tool for malicious intent would be performing a reconnaissance attack. Through the capture of network packets, weak security network connectivity protocols such as Telnet can be caught, inspected, and then analyzed for detailed network information, including passwords.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-025",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What is a vulnerability that allows criminals to inject scripts into web pages viewed by users?",
+    "options": [
+      "XML injection",
+      "Cross-site scripting",
+      "buffer overflow",
+      "SQL injection"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.5.2\nCross-site scripting (XSS) allows criminals to inject scripts that contain malicious code into web applications.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-026",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What is a characteristic of the WLAN passive discover mode?",
+    "options": [
+      "The beaconing feature on the AP is disabled.",
+      "The client must know the name of the SSID to begin the discover process.",
+      "The AP periodically sends beacon frames containing the SSID.",
+      "The client begins the discover process by sending a probe request."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.1.6\nIn passive mode, the wireless clients learn what networks and APs are available. The client learns this information from beacon frames, sent by the APs, that contain the WLAN SSID, supported standards, and security settings.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-027",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "What are two drawbacks to using HIPS? (Choose two.)",
+    "options": [
+      "If the network traffic stream is encrypted, HIPS is unable to access unencrypted forms of the traffic.",
+      "HIPS installations are vulnerable to fragmentation attacks or variable TTL attacks.",
+      "With HIPS, the success or failure of an attack cannot be readily determined.",
+      "With HIPS, the network administrator must verify support for all the different operating systems used in the network.",
+      "HIPS has difficulty constructing an accurate network picture or coordinating events that occur across the entire network."
+    ],
+    "correct_index": 3,
+    "correct_indices": [
+      3,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 6.1.8\nTwo disadvantages of deploying HIPS are (1) that it cannot create a complete view of the network or have knowledge of events that might be occurring beyond an individual host and (2) every host operating system within the organization must be supported. However, an advantage of using HIPS is that it can monitor and protect the operating system as well as critical system processes on each network host.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-028",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/network-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "Network Security",
+    "subtopic": "Network Security",
+    "question": "An attacker is redirecting traffic to a false default gateway in an attempt to intercept the data traffic of a switched network. What type of attack could achieve this?",
+    "options": [
+      "ARP cache poisoning",
+      "DHCP spoofing",
+      "TCP SYN flood",
+      "DNS tunneling"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.1.6\nIn DHCP spoofing attacks, a threat actor configures a fake DHCP server on the network to issue DHCP addresses to clients with the aim of forcing the clients to use a false or invalid default gateway. A man-in-the-middle attack can be created by setting the default gateway address to the IP address of the threat actor.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-029",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What principle prevents the disclosure of information to unauthorized people, resources, and processes?",
+    "options": [
+      "confidentiality",
+      "integrity",
+      "accounting",
+      "availability",
+      "nonrepudiation"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.1.3\nThe security principle of confidentiality refers to the prevention of the disclosure of information to unauthorized people, resources, and processes.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-030",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "A user is proposing the purchase of a patch management solution for a company. The user wants to give reasons why the company should spend money on a solution. What benefits does patch management provide? (Choose three.)",
+    "options": [
+      "Administrators can approve or deny patches.",
+      "Updates can be forced on systems immediately.",
+      "Patches can be chosen by the user.",
+      "Computers require a connection to the Internet to receive patches.",
+      "Updates cannot be circumvented.",
+      "Patches can be written quickly."
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      1,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 9.1.5\nA centralized patch management system can speed up deployment of patches and automate the process. Other good reasons to using an automated patch update service include the following:\n- Administrators control the update process.\n- Reports are generated.\n- Updates are provided from a local server.\n- Users cannot circumvent the update process.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-031",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What are two advantages of the NTFS file system compared with FAT32? (Choose two.)",
+    "options": [
+      "NTFS allows faster access to external peripherals such as a USB drive.",
+      "NTFS supports larger files.",
+      "NTFS provides more security features.",
+      "NTFS allows faster formatting of drives.",
+      "NTFS is easier to configure.",
+      "NTFS allows the automatic detection of bad sectors."
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      2
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 7.2.3\nThe file system has no control over the speed of access or formatting of drives, and the ease of configuration is not file system-dependent.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-032",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What are three access control security services? (Choose three.)",
+    "options": [
+      "access",
+      "availability",
+      "accounting",
+      "authentication",
+      "repudiation",
+      "authorization"
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      3,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 9.2.2\nThis question refers to AAA authentication, authorization, and accountability.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-033",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What three tasks are accomplished by a comprehensive security policy? (Choose three.)",
+    "options": [
+      "is not legally binding",
+      "gives security staff the backing of management",
+      "vagueness",
+      "defines legal consequences of violations",
+      "useful for management",
+      "sets rules for expected behavior"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 10.3.5\nThe security policy of an organization accomplishes several tasks:\n\nIt demonstrates the commitment to security by an organization.\nIt sets the rules for expected behavior.\nIt ensures consistency in system operations, and software and hardware acquisition use and maintenance.\nIt defines the legal consequences of violations.\nIt gives security staff the backing of management.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-034",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "In the Linux shell, which character is used between two commands to instruct the shell to combine and execute these two commands in sequence?",
+    "options": [
+      "$",
+      "#",
+      "%",
+      "|"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.7.6\nIn the Linux shell, several commands can be combined to perform a complex task. This technique is known as piping. The piping process is indicated by inserting the character “|” between two consecutive commands.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-035",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "A PC user issues the netstat command without any options. What is displayed as the result of this command?",
+    "options": [
+      "a list of all established active TCP connections",
+      "a local routing table",
+      "a historical list of successful pings that have been sent",
+      "a network connection and usage report"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.4.1\nWhen used by itself (without any options), the netstat command will display all the active TCP connections that are available.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-036",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Why would a network administrator choose Linux as an operating system in the Security Operations Center (SOC)?",
+    "options": [
+      "More network applications are created for this environment.",
+      "It is easier to use than other operating systems.",
+      "The administrator has more control over the operating system.",
+      "It is more secure than other server operating systems."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.1.2\nThere are several reasons why Linux is a good choice for the SOC.\nLinux is open source.\nThe command line interface is a very powerful environment.\nThe user has more control over the operating system.\nLinux allows for better network communication control.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-037",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What are three states of data during which data is vulnerable? (Choose three.)",
+    "options": [
+      "data in-transit",
+      "data decrypted",
+      "data in-process",
+      "data encrypted",
+      "purged data",
+      "stored data"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      2,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 10.1.2\nA cybersecurity specialist must be aware of each of the three states of data to effectively protect data and information. Purged data was stored data. Encrypted and decrypted data can be in any of the three states.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-038",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Which two options are window managers for Linux? (Choose two.)",
+    "options": [
+      "PenTesting",
+      "KDE",
+      "File Explorer",
+      "Kali",
+      "Gnome"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 8.6.1\nThe X Window System provides the basic framework for a GUI, but the GUI itself varies greatly between different distributions. Two window managers are Gnome and KDE.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-039",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What term describes a set of software tools designed to increase the privileges of a user or to grant access to the user to portions of the operating system that should not normally be allowed?",
+    "options": [
+      "package manager",
+      "rootkit",
+      "penetration testing",
+      "compiler"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.7.5\nA rootkit is used by an attacker to secure a backdoor to a compromised computer, grant access to portions of the operating system normally not permitted, or increase the privileges of a user.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-040",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What is the difference between an HIDS and a firewall?",
+    "options": [
+      "An HIDS blocks intrusions, whereas a firewall filters them.",
+      "An HIDS monitors operating systems on host computers and processes file system activity. Firewalls allow or deny traffic between the computer and other systems.",
+      "A firewall allows and denies traffic based on rules and an HIDS monitors network traffic.",
+      "A firewall performs packet filtering and therefore is limited in effectiveness, whereas an HIDS blocks intrusions.",
+      "An HIDS works like an IPS, whereas a firewall just monitors traffic."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.1.6\nIn order to monitor local activity an HIDS should be implemented. Network activity monitors are concerned with traffic and not operating system activity.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-041",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Consider the result of the ls -l command in the Linux output below. What are the file permissions assigned to the sales user for the analyst.txt file?",
+    "options": [
+      "read, write, execute",
+      "read only",
+      "read, write",
+      "write only"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.5.2\nThe file permissions are always displayed in the User, Group and Other order. In the example displayed, the file has the following permissions:\nThe dash (-) means that this is a file. For directories, the first dash would replaced with a “d”.\nThe first set of characters is for user permission (rwx). The user, sales, who owns the file can read, write and execute the file.\nThe second set of characters is for group permissions (rw-). The group, staff, who owns the file can read and write to the file.\nThe third set of characters is for any other user or group permissions (r–). Any other user or group on the computer can only read the file.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-042",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Which statement describes the term iptables?",
+    "options": [
+      "It is a file used by a DHCP server to store current active IP addresses.",
+      "It is a DHCP application in Windows.",
+      "It is a rule-based firewall application in Linux.",
+      "It is a DNS daemon in Linux."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.3.1\nIptables is an application that allows Linux system administrators to configure network access rules.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-043",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "On a Windows host, which tool can be used to create and maintain block lists and allow lists?",
+    "options": [
+      "Group Policy Editor",
+      "Local Users and Groups",
+      "Task Manager",
+      "Computer Management"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.4.2\nIn Windows, block listing and allow listing settings can be managed through the Group Policy Editor.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-044",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "A client device has initiated a secure HTTP request to a web browser. Which well-known port address number is associated with the destination address?",
+    "options": [
+      "80",
+      "404",
+      "443",
+      "110"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.3.2\nPort numbers are used in TCP and UDP communications to differentiate between the various services running on a device. The well-known port number used by HTTPs is port 443.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-045",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Which statement describes the Cisco Threat Grid Glovebox?",
+    "options": [
+      "It is a host-based intrusion detection system (HIDS) solution to fight against malware.",
+      "It is a firewall appliance.",
+      "It is a sandbox product for analyzing malware behaviors.",
+      "It is a network-based IDS/IPS."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.4.3\nCisco ThreatGrid Glovebox is a sandbox product for analyzing malware behaviors.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-046",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "Why is Kali Linux a popular choice in testing the network security of an organization?",
+    "options": [
+      "It is a network scanning tool that prioritizes security risks.",
+      "It can be used to test weaknesses by using only malicious software.",
+      "It is an open source Linux security distribution containing many penetration tools.",
+      "It can be used to intercept and log network traffic."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.1.4\nKali is an open source Linux security distribution that is commonly used by IT professionals to test the security of networks.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-047",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "multi_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What three methods help to ensure system availability? (Choose three.)",
+    "options": [
+      "system backups",
+      "system resiliency",
+      "equipment maintenance",
+      "fire extinguishers",
+      "up-to-date operating systems",
+      "integrity checking"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      2,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 10.1.8\nMethods used to ensure high availability include system redundancy, system backups, increased system resiliency, equipment maintenance, operating system and software updates and patches, and proactive plans for swift recovery from unforeseen disasters.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-048",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What would be a reason for a computer user to use the Task Manager Performance tab?",
+    "options": [
+      "to check the CPU usage of the PC",
+      "to increase the performance of the CPU",
+      "to view the services that are currently running on the PC",
+      "to view the processes that are running and end a process if needed"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.3.6\nThe Performance tab is commonly used to check current computer performance. Two key areas that are shown are memory and CPU usage.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-049",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "What is the function of the kernel of an operating system?",
+    "options": [
+      "It provides a user interface that allows users to request a specific task.",
+      "It is an application that allows the initial configuration of a Cisco device.",
+      "The kernel provisions hardware resources to meet software requirements.",
+      "The kernel links the hardware drivers with the underlying electronics of a computer."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.2.1\nOperating systems function with a shell, a kernel, and the hardware. The shell interfaces with the users, allowing them to request specific tasks from the device. The kernel provisions resources from the hardware to meet software requirements. The hardware functions by using drivers and their underlying electronics. The hardware represents the physical components of the device.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-050",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "A security specialist is asked for advice on a security measure to prevent unauthorized hosts from accessing the home network of employees. Which measure would be most effective?",
+    "options": [
+      "Implement intrusion detection systems.",
+      "Implement a firewall.",
+      "Implement RAID.",
+      "Implement a VLAN."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.3.2\nProtecting data confidentiality requires an understanding of the technologies used to protect data in all three data states.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-051",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/os-and-endpoint-security-checkpoint-exam-answers.html",
+    "type": "single_choice",
+    "topic": "OS and Endpoint Security",
+    "subtopic": "OS and Endpoint Security",
+    "question": "A user creates a file with .ps1 extension in Windows. What type of file is it?",
+    "options": [
+      "PowerShell cmdlet",
+      "PowerShell function",
+      "PowerShell script",
+      "PowerShell documentation"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.3.3\nThe types of commands that PowerShell can execute include the following:\n\ncmdlets - perform an action and return an output or object to the next command that will be executed\nPowerShell scripts - files with a .ps1 extension that contain PowerShell commands that are executed\nPowerShell functions - pieces of code that can be referenced in a script",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-052",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which security management function is concerned with the inventory and control of hardware and software configurations of systems?",
+    "options": [
+      "configuration management",
+      "vulnerability management",
+      "risk management",
+      "asset management"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.2.2 (Topic 11.2.2)\nSecurity risks can be reduced through secure device configuration. Configuration management addresses the inventory and control of hardware and software configurations of systems.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-053",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What device would be used as a second line of defense in a defense-in-depth approach?",
+    "options": [
+      "edge router",
+      "internal router",
+      "switch",
+      "firewall"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.1.9 (Topic 11.1.9)\nIn a defense-in-depth approach, the edge router would form the first line of defense. The firewall would be the second line of defense followed by the internal router making up the third line of defense.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-054",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which security measure is typically found both inside and outside a data center facility?",
+    "options": [
+      "biometrics access",
+      "continuous video surveillance",
+      "a gate",
+      "exit sensors",
+      "security traps"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.1.5 (Topic 12.1.5)\nContinuous video surveillance is a security measure found both inside and outside a data center facility. A gate provides outside perimeter security. Security traps, biometrics access, and exit sensors provide inside perimeter security.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-055",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is a characteristic of the security artichoke, defense-in-depth approach?",
+    "options": [
+      "Threat actors can easily compromise all layers safeguarding the data or systems.",
+      "Each layer has to be penetrated before the threat actor can reach the target data or system.",
+      "Threat actors no longer have to peel away each layer before reaching the target data or system.",
+      "Threat actors can no longer penetrate any layers safeguarding the data or system."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.1.10 (Topic 11.1.10)\nIn the security artichoke, defense-in-depth approach not every layer needs to be penetrated by the threat actor in order to get to the data or systems. Each layer provides a layer of protection while simultaneously providing a path to attack.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-056",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which two options are security best practices that help mitigate BYOD risks? (Choose two.)",
+    "options": [
+      "Only turn on Wi-Fi when using the wireless network.",
+      "Only allow devices that have been approved by the corporate IT team.",
+      "Use paint that reflects wireless signals and glass that prevents the signals from going outside the building.",
+      "Keep the device OS and software updated.",
+      "Decrease the wireless antenna gain level.",
+      "Use wireless MAC address filtering."
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 1.3.3 (Topic 11.3.3)\nMany companies now support employees and visitors attaching and using wireless devices that connect to and use the corporate wireless network. This practice is known as a bring-your-own-device policy or BYOD. Commonly, BYOD security practices are included in the security policy. Some best practices that mitigate BYOD risks include the following:\nUse unique passwords for each device and account.\nTurn off Wi-Fi and Bluetooth connectivity when not being used. Only connect to trusted networks.\nKeep the device OS and other software updated.\nBackup any data stored on the device.\nSubscribe to a device locator service with a remote wipe feature.\nProvide antivirus software for approved BYODs.\nUse Mobile Device Management (MDM) software that allows IT teams to track the device and implement security settings and software controls.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-057",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which type of business policy establishes the rules of conduct and the responsibilities of employees and employers?",
+    "options": [
+      "data",
+      "security",
+      "company",
+      "employee"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.3.1 (Topic 11.3.1)\nBusiness policies set a baseline of acceptable use. Company policies establish the rules and conduct and the responsibilities of both employees andthe employer. Company policies protect the rights of the workers as well as the business interests of the company.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-058",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which network monitoring tool is in the category of network protocol analyzers?",
+    "options": [
+      "Wireshark",
+      "SIEM",
+      "SPAN",
+      "SNMP"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.2.5 (Topic 11.2.5)\nWireshark is a network protocol analyzer used to capture network traffic. The traffic captured by Wireshark is saved in PCAP files and includes interface information and timestamps.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-059",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is a strength of using a hashing function?",
+    "options": [
+      "It is a one-way function and not reversible.",
+      "Two different files can be created that have the same output.",
+      "It is not commonly used in security.",
+      "It can take only a fixed length message.",
+      "It has a variable length output."
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.7 (Topic 12.2.7)\nUnderstanding the properties of a hash function shows its applicability such as one-way function, arbitrary input length, and fixed output.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-060",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "A user has created a new program and wants to distribute it to everyone in the company. The user wants to ensure that when the program is downloaded that the program is not changed while in transit. What can the user do to ensure that the program is not changed when downloaded?",
+    "options": [
+      "Encrypt the program and require a password after it is downloaded.",
+      "Create a hash of the program file that can be used to verify the integrity of the file after it is downloaded.",
+      "Turn off antivirus on all the computers.",
+      "Install the program on individual computers.",
+      "Distribute the program on a thumb drive."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.7 (Topic 12.2.7)\nHashing is a method to ensure integrity and ensures that the data is not changed.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-061",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is a purpose of implementing VLANs on a network?",
+    "options": [
+      "They eliminate network collisions.",
+      "They prevent Layer 2 loops.",
+      "They can separate user traffic.",
+      "They allow switches to forward Layer 3 packets without a router."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.4.2 (Topic 12.4.2)\nVLANs are used on a network to separate user traffic based on factors such as function, project team, or application, without regard for the physical location of the user or device.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-062",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "A user is purchasing a new server for the company data center. The user wants disk striping with parity on three disks. Which RAID level should the user implement?",
+    "options": [
+      "1+0",
+      "0",
+      "5",
+      "1"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.6.7 (Topic 12.6.7)\nRAID 5 striping with parity would be the best choice.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-063",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "A company is developing an internet store website. Which protocol should be used to transfer credit card information from customers to the company web server?",
+    "options": [
+      "FTPS",
+      "HTTP",
+      "HTTPS",
+      "SSH",
+      "WPA2"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.3.4 (Topic 12.3.4)\nHypertext Transfer Protocol (HTTP) provides web connectivity and website services. HTTP does not use encryption when transmitting content, leaving the data in transit vulnerable to monitoring and attack. HTTPS uses SSL/TLS to encrypt communication between the client and the server, thus providing confidentiality and preventing eavesdropping and tampering.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-064",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Why is asset management a critical function of a growing organization against security threats?",
+    "options": [
+      "It serves to preserve an audit trail of all new purchases.",
+      "It allows for a build of a comprehensive AUP.",
+      "It identifies the ever increasing attack surface to threats.",
+      "It prevents theft of older assets that are decommissioned."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.1.2 (Topic 11.1.2)\nAsset management is a critical component of a growing organization from a security aspect. Asset management consists of inventorying all assets, and then developing and implementing policies and procedures to protect them. As an organization grows, so does the attack surface in terms of security threats. Each of these assets can attract different threat actors who have different skill levels and motivations. Asset management can help mitigate these threats by inventorying the risks as the attack surface grows.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-065",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is an example of the implementation of physical security?",
+    "options": [
+      "ensuring that all operating system and antivirus software is up to date",
+      "encrypting all sensitive data that is stored on the servers",
+      "requiring employees to use a card key when entering a secure area",
+      "establishing personal firewalls on each computer"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.1.2 (Topic 13.1.2)\nEncrypting data, keeping software up to date, and the use of personal firewalls are all security precautions, but will not restrict physical access to secure areas by only authorized people.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-066",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "A large retail company uses EAP-based authentication in conjunction with 802.1X. When the client first initiates communication on the wireless network, which type of authentication method is used by the client to associate with the AP?",
+    "options": [
+      "WPA3",
+      "Open Authentication",
+      "WPA",
+      "WPA2"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.5.5 (Topic 12.5.5)\nWhen 802.1X is used in conjunction with EAP for authentication, a wireless device first uses Open Authentication to associate with the AP. Then, the wireless controller becomes the middleman in the authentication process between the end device and the authentication server. The wireless client cannot pass data onto the wireless network until successful authentication with the authentication server has occurred.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-067",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What are three examples of administrative access controls? (Choose three.)",
+    "options": [
+      "hiring practices",
+      "background checks",
+      "encryption",
+      "guard dogs",
+      "policies and procedures",
+      "intrusion detection system (IDS)"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      1,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 3.1.4 (Topic 13.1.4)\nAdministrative access controls are defined by organizations to implement and enforce all aspects of controlling unauthorized access and include the following:\nPolicies\nProcedures\nHiring practices\nBackground checks\nData classification\nSecurity training\nReviews",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-068",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which access control model applies the strictest access control and is often used in military and mission critical applications?",
+    "options": [
+      "attribute-based",
+      "nondiscretionary",
+      "mandatory",
+      "discretionary"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.2 (Topic 13.2.2)\nMilitary and mission critical applications typically use mandatory access control which applies the strictest access control to protect network resources.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-069",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is the purpose of the network security authentication function?",
+    "options": [
+      "to keep track of the actions of a user",
+      "to require users to prove who they are",
+      "to determine which resources a user can access",
+      "to provide challenge and response questions"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.4.1 (Topic 13.4.1)\nAuthentication, authorization, and accounting are network services collectively known as AAA. Authentication requires users to prove who they are. Authorization determines which resources the user can access. Accounting keeps track of the actions of the user.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-070",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "multi_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "A network administrator is configuring an AAA server to manage RADIUS authentication. Which two features are included in RADIUS authentication? (Choose two.)",
+    "options": [
+      "single process for authentication and authorization",
+      "encryption for only the data",
+      "encryption for all communication",
+      "separate processes for authentication and authorization",
+      "hidden passwords during transmission"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 3.4.2 (Topic 13.4.2)\nRADIUS authentication supports the following features:\nRADIUS authentication and authorization as one process\nEncrypts only the password\nUtilizes UDP\nSupports remote-access technologies, 802.1X, and Session Initiation Protocol (SIP)",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-071",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Passwords, passphrases, and PINs are examples of which security term?",
+    "options": [
+      "access",
+      "authentication",
+      "identification",
+      "authorization"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.1.9 (Topic 13.1.9)\nAuthentication methods are used to strengthen access control systems. It is important to understand the available authentication methods.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-072",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "An intern has started working in the support group. One duty is to set local policy for passwords on the workstations. What tool would be best to use?",
+    "options": [
+      "grpol.msc",
+      "password policy",
+      "secpol.msc",
+      "system administration",
+      "account policy"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.3.7 (Topic 13.3.7)\nLocal policies are not group policies and only work on the local machine. Local policies can, however, be overridden if the machine is part of a Windows domain.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-073",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "What is privilege escalation?",
+    "options": [
+      "Everyone is given full rights by default to everything and rights are taken away only when someone abuses privileges.",
+      "A security problem occurs when high ranking corporate officials demand rights to systems or files that they should not have.",
+      "Someone is given rights because she or he has received a promotion.",
+      "Vulnerabilities in systems are exploited to grant higher levels of privilege than someone or some process should have."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.2 (Topic 13.2.2)\nWith privilege escalation, vulnerabilities are exploited to grant higher levels of privilege. After the privilege is granted, the threat actor can access sensitive information or take control of the system.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-074",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-principles-practices-and-processes-of-network-defense-answers.html",
+    "type": "single_choice",
+    "topic": "Network Defense Principles",
+    "subtopic": "Network Defense Principles",
+    "question": "Which access control model allows users to control access to data as an owner of that data?",
+    "options": [
+      "nondiscretionary access control",
+      "mandatory access control",
+      "attribute-based access control",
+      "discretionary access control"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.2 (Topic 13.2.2)\nIn the discretionary access control (DAC) model, users can control access to data as owners of the data.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-075",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "When an inbound Internet-traffic ACL is being implemented, what should be included to prevent the spoofing of internal networks?",
+    "options": [
+      "ACEs to prevent broadcast address traffic",
+      "ACEs to prevent traffic from private address spaces",
+      "ACEs to prevent ICMP traffic",
+      "ACEs to prevent SNMP traffic",
+      "ACEs to prevent HTTP traffic"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.6.1 (Topic 14.6.1)\nCommon ACEs to assist with antispoofing include blocking packets that have a source address in the 127.0.0.0/8 range, any private address, or any multicast addresses. Furthermore, the administrator should not allow any outbound packets with a source address other than a valid address that is used in the internal networks of the organization.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-076",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What are two characteristics of a stateful firewall? (Choose two.)",
+    "options": [
+      "uses static packet filtering techniques",
+      "uses connection information maintained in a state table",
+      "prevents Layer 7 attacks",
+      "analyzes traffic at Layers 3, 4 and 5 of the OSI model",
+      "uses complex ACLs which can be difficult to configure"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 5.1.2 (Topic 15.1.2)\nStateful firewalls are the most versatile and the most common firewall technologies in use. Stateful firewalls provide stateful packet filtering by using connection information maintained in a state table. Stateful filtering is a firewall architecture that is classified at the network layer. It also analyzes traffic at OSI Layers 4 and 5.​ Stateful firewalls cannot prevent application layer attacks because they do not examine the actual contents of an HTTP connection.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-077",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "How does a firewall handle traffic when it is originating from the public network and traveling to the DMZ network?",
+    "options": [
+      "Traffic that is originating from the public network is inspected and selectively permitted when traveling to the DMZ network.",
+      "Traffic that is originating from the public network is usually forwarded without inspection when traveling to the DMZ network.",
+      "Traffic that is originating from the public network is usually blocked when traveling to the DMZ network.",
+      "Traffic that is originating from the public network is usually permitted with little or no restriction when traveling to the DMZ network."
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.1 (Topic 15.2.1)\nTraffic originating from the public network and traveling toward the DMZ is selectively permitted and inspected. This type of traffic is typically email, DNS, HTTP, or HTTPS traffic. Return traffic from the DMZ to the public network is dynamically permitted.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-078",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which type of firewall is commonly part of a router firewall and allows or blocks traffic based on Layer 3 and Layer 4 information?",
+    "options": [
+      "stateless firewall",
+      "proxy firewall",
+      "stateful firewall",
+      "application gateway firewall"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.1.2 (Topic 15.1.2)\nA stateless firewall uses a simple policy table look-up that filters traffic based on specific criteria. These firewalls are usually part of a router firewall. They permit or deny traffic based on Layer 3 and Layer 4 information.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-079",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What is one limitation of a stateful firewall?",
+    "options": [
+      "not as effective with UDP- or ICMP-based traffic",
+      "poor log information",
+      "cannot filter unnecessary traffic",
+      "weak user authentication"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.1.5 (Topic 15.1.5)\nLimitations of stateful firewalls include the following:\nStateful firewalls cannot prevent application layer attacks.\nProtocols such as UDP and ICMP are not stateful and do not generate information needed for a state table.\nAn entire range of ports must sometimes be opened in order to support specific applications that open multiple ports.\nStateful firewalls lack user authentication.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-080",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "How does a firewall handle traffic when it is originating from the private network and traveling to the DMZ network?",
+    "options": [
+      "The traffic is selectively denied based on service requirements.",
+      "The traffic is selectively permitted and inspected.",
+      "The traffic is usually blocked.",
+      "The traffic is usually permitted with little or no restrictions."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.1 (Topic 15.2.1)\nTraffic originating from the private network is inspected as it travels toward the public or DMZ network. This traffic is permitted with little or no restriction. Inspected traffic returning from the DMZ or public network to the private network is permitted.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-081",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "When a Cisco IOS zone-based policy firewall is being configured, which three actions can be applied to a traffic class? (Choose three.)",
+    "options": [
+      "reroute",
+      "queue",
+      "drop",
+      "pass",
+      "shape",
+      "inspect"
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      3,
+      5
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 6.2.1 (Topic 16.2.1)\nThe inspect CCP action is similar to the classic firewall ip inspect command in that it inspects traffic going through the firewall and allowing return traffic that is part of the same flow to pass through the firewall. The drop action is similar to the deny parameter in an ACL. This action drops whatever traffic fits the defined policy. The pass action is similar to a permit ACL statement–traffic is allowed to pass through because it met the criteria of the defined policy statement.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-082",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which two statements describe the two configuration models for Cisco IOS firewalls? (Choose two.)",
+    "options": [
+      "Both IOS Classic Firewall and ZPF models require ACLs to define traffic filtering policies.",
+      "ZPF must be enabled in the router configuration before enabling an IOS Classic Firewall.",
+      "The IOS Classic Firewall and ZPF cannot be combined on a single interface.",
+      "IOS Classic Firewalls and ZPF models can be enabled on a router concurrently.",
+      "IOS Classic Firewalls must be enabled in the router configuration before enabling ZPF."
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 6.1.1 (Topic 16.1.1)\nThere are two configuration models for Cisco IOS Firewalls, IOS Classic Firewalls and zone-based policy firewalls (ZPF). Both configuration models can be enabled concurrently on a router but they cannot be combined on a single interface. One benefit of using ZPF is that ZPF is not dependent on ACLs.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-083",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What are two benefits of using a ZPF rather than a Classic Firewall? (Choose two.)",
+    "options": [
+      "With ZPF, the router will allow packets unless they are explicitly blocked.",
+      "ZPF policies are easy to read and troubleshoot.",
+      "Multiple inspection actions are used with ZPF.",
+      "The ZPF is not dependent on ACLs.",
+      "ZPF allows interfaces to be placed into zones for IP inspection."
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 6.1.1 (Topic 16.1.1)\nThere are several benefits of a ZPF:\n– It is not dependent on ACLs.\n– The router security posture is to block unless explicitly allowed.\n– Policies are easy to read and troubleshoot with C3PL.\n– One policy affects any given traffic, instead of needing multiple ACLs and inspection actions.\n​In addition, an interface cannot be simultaneously configured as a security zone member and for IP inspection.​",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-084",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "When using Cisco IOS zone-based policy firewall, where is the inspection policy applied?",
+    "options": [
+      "to a zone pair",
+      "to a global service policy",
+      "to a zone",
+      "to an interface"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.3.5 (Topic 16.3.5)\nAfter configuring the firewall policy, apply the policy to traffic that would flow between a pair of zones. Use the zone-pair security command in global configuration mode.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-085",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which zone-based policy firewall zone is system-defined and applies to traffic destined for the router or originating from the router?",
+    "options": [
+      "inside zone",
+      "outside zone",
+      "system zone",
+      "local zone",
+      "self zone"
+    ],
+    "correct_index": 4,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.3 (Topic 16.2.3)\nZone-based policy firewalls typically have the private (internal or trusted) zone, the public (external or untrusted) zone, and the default self zone, which does not require any interfaces. The private or internal zone is commonly used for internal LANs. The public zone would include the interfaces that connect to an external (outside the business) interface.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-086",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which cloud security domain covers cloud-specific aspects of infrastructure security and foundations for operating securely in the cloud?",
+    "options": [
+      "Application Security",
+      "Data Security and Encryption",
+      "Management Plane and Business Continuity",
+      "Infrastructure Security"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.3.1 (Topic 17.3.1)\nThe Security Guidance for Critical Areas of Focus in Cloud Computing v4 document developed by the Cloud Security Alliance (CSA) covers 14 domains of cloud security. Some of these domains are:\n\nInfrastructure Security - describes cloud-specific aspects of infrastructure security and the foundation for operating securely in the cloud.\nData Security and Encryption - describes those controls related to securing the data itself, of which encryption is one of the most important.\nApplication Security - provides guidance on how to securely build and deploy applications in cloud computing environments, specifically for PaaS and IaaS.\nManagement Plane and Business Continuity - describes the need to secure the cloud computing management plane and business continuity and disaster recovery procedures.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-087",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which technique can be used to leverage virtual network topologies to run smaller and more isolated networks without incurring additional hardware costs?",
+    "options": [
+      "shadow IT",
+      "microsegmentation",
+      "fog computing",
+      "edge computing"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.3.3 (Topic 17.3.3)\nMicrosegmentation (also referred to as hypersegregation) leverages virtual network topologies to run smaller and more isolated networks without incurring additional hardware costs. Microsegmentation techniques allow for more granular control of security for traffic and workflows within the cloud.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-088",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which algorithm is used with symmetric encryption to provide confidentiality?",
+    "options": [
+      "RSA",
+      "MD5",
+      "AES",
+      "ECC"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.1.2 (Topic 18.1.2)\nAdvanced Encryption Standard (AES) is a symmetric encryption algorithm. MD5 is a hashing algorithm while RSA and ECC are asymmetric encryption algorithms.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-089",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "In which phase of application development is new software verified to run under the required security settings?",
+    "options": [
+      "testing",
+      "staging",
+      "developing",
+      "provisioning"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.4.1 (Topic 17.4.1)\nIn the staging phase developers test the application in a staging environment to verify that software runs under the required security settings.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-090",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What is the description of VM sprawl?",
+    "options": [
+      "The demand for VMs is greater than the ability to create VMs.",
+      "When a process breaks out of the VM and interacts with the host operating system.",
+      "VMs are spread over too large of a geographic area.",
+      "There are more VMs than can be effectively managed."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 7.6.2 (Topic 17.6.2)\nVM Sprawl occurs when an organization has more VMs on the network than it can effectively control and manage.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-091",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which measure can a security analyst take to perform effective security monitoring against network traffic encrypted by SSL technology?",
+    "options": [
+      "Use a Syslog server to capture network traffic.",
+      "Require remote access connections through IPsec VPN.",
+      "Deploy a Cisco ASA.",
+      "Deploy a Cisco SSL Appliance."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.7.3 (Topic 18.7.3)\nDeploy a Cisco SSL Appliance to decrypt SSL traffic and send it to intrusion prevention system (IPS) appliances to identify risks normally hidden by SSL.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-092",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What technology has a function of using trusted third-party protocols to issue credentials that are accepted as an authoritative identity?",
+    "options": [
+      "hashing algorithms",
+      "PKI certificates",
+      "symmetric keys",
+      "digital signatures"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.6.2 (Topic 18.6.2)\nDigital certificates are used to prove the authenticity and integrity of PKI certificates, but a PKI Certificate Authority is a trusted third-party entity that issues PKI certificates. PKI certificates are public information and are used to provide authenticity, confidentiality, integrity, and nonrepudiation services that can scale to large requirements.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-093",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "An IT enterprise is recommending the use of PKI applications to securely exchange information between the employees. In which two cases might an organization use PKI applications to securely exchange information between users? (Choose two.)",
+    "options": [
+      "file and directory access permission",
+      "HTTPS web service",
+      "local NTP server",
+      "802.1x authentication",
+      "FTP transfers"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 8.7.1 (Topic 18.7.1)\nThe Public Key Infrastructure (PKI) is a third party-system referred to as a certificate authority or CA. The PKI is the framework used to securely exchange information between parties. Common PKI applications are as follows:\nSSL/TLS certificate-based peer authentication\nSecure network traffic using IPsec VPNs\nHTTPS Web traffic\nControl access to the network using 802.1x authentication\nSecure email using the S/MIME protocol\nSecure instant messaging\nApprove and authorize applications with Code Signing\nProtect user data with the Encryption File System (EFS)\nImplement two-factor authentication with smart cards\nSecuring USB storage devices",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-094",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "Which type of packet is unable to be filtered by an outbound ACL?",
+    "options": [
+      "router-generated packet",
+      "ICMP packet",
+      "broadcast packet",
+      "multicast packet"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.5.1 (Topic 14.5.1)\nTraffic that originates within a router such as pings from a command prompt, remote access from a router to another device, or routing updates are not affected by outbound access lists. The traffic must flow through the router in order for the router to apply the ACEs.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-095",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What is the first step in configuring a Cisco IOS zone-based policy firewall via the CLI?",
+    "options": [
+      "Assign policy maps to zone pairs.",
+      "Create zones.",
+      "Define traffic classes.",
+      "Assign router interfaces to zones.",
+      "Define firewall policies."
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.3.1 (Topic 16.3.1)\nThe steps for configuring a Cisco IOS zone-based policy firewall are as follows:\n\nCreate zones.\nDefine traffic classes.\nDefine firewall policies.\nApply policy maps to zone pairs.\nAssign router interfaces to zones.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-096",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "multi_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "What are two properties of a cryptographic hash function? (Choose two.)",
+    "options": [
+      "Complex inputs will produce complex hashes.",
+      "Hash functions can be duplicated for authentication purposes.",
+      "The output is a fixed length.",
+      "The input for a particular hash algorithm has to have a fixed size.",
+      "The hash function is one way and irreversible."
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 8.3.3 (Topic 18.3.3)\nA cryptographic hash function should have the following properties:\n\nThe input can be any length.\nThe output has a fixed length.\nThe hash value is relatively easy to compute for any given input.\nThe hash is one way and not reversible.\nThe hash is collision free, meaning that two different input values will result in different hash values",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-097",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-firewalls-cryptography-and-cloud-security-answers.html",
+    "type": "single_choice",
+    "topic": "Firewalls, Cryptography & Cloud",
+    "subtopic": "Firewalls, Cryptography & Cloud",
+    "question": "A customer purchases an item from an e-commerce site. The e-commerce site must maintain proof that the data exchange took place between the site and the customer. Which feature of digital signatures is required?",
+    "options": [
+      "integrity of digitally signed data",
+      "confidentiality of the public key",
+      "authenticity of digitally signed data",
+      "nonrepudiation of the transaction"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 8.5.1 (Topic 18.5.1)\nDigital signatures provide three basic security services:\nAuthenticity of digitally signed data - Digital signatures authenticate a source, proving that a certain party has seen and signed the data in question.\nIntegrity of digitally signed data - Digital signatures guarantee that the data has not changed from the time it was signed.\nNonrepudiation of the transaction - The recipient can take the data to a third party, and the third party accepts the digital signature as a proof that this data exchange did take place. The signing party cannot repudiate that it has signed the data.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-098",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "multi_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which two technologies are primarily used on peer-to-peer networks? (Choose two.)",
+    "options": [
+      "Darknet",
+      "Snort",
+      "BitTorrent",
+      "Bitcoin",
+      "Wireshark"
+    ],
+    "correct_index": 2,
+    "correct_indices": [
+      2,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 9.2.4 (Topic 19.2.4)\nBitcoin is used to share a distributed database or ledger. BitTorrent is used for file sharing.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-099",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which technique would a threat actor use to disguise traces of an ongoing exploit?",
+    "options": [
+      "Use SSL to encapsulate malware.",
+      "Create an invisible iFrame on a web page.",
+      "Corrupt time information by attacking the NTP infrastructure.",
+      "Encapsulate other protocols within DNS to evade security measures."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.1.2 (Topic 19.1.2)\nThe Network Time Protocol (NTP) uses a hierarchy of time sources to provide a consistent time clock to network infrastructure devices. Threat actors may attack the NTP infrastructure in order to corrupt time information that is used in network logs.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-100",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which type of attack is carried out by threat actors against a network to determine which IP addresses, protocols, and ports are allowed by ACLs?",
+    "options": [
+      "reconnaissance",
+      "phishing",
+      "social engineering",
+      "denial of service"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.2.1 (Topic 19.2.1)\nPacket filtering ACLs use rules to filter incoming and outgoing traffic. These rules are defined by specifying IP addresses, port numbers, and protocols to be matched. Threat actors can use a reconnaissance attack involving port scanning or penetration testing to determine which IP addresses, protocols, and ports are allowed by ACLs.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-101",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "What is the purpose of Tor?",
+    "options": [
+      "to allow users to browse the Internet anonymously",
+      "to securely connect to a remote network over an unsecure link such as an Internet connection",
+      "to inspect incoming traffic and look for any that violates a rule or matches the signature of a known exploit",
+      "to donate processor cycles to distributed computational tasks in a processor sharing P2P network"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.2.4 (Topic 19.2.4)\nTor is a software platform and network of peer-to-peer (P2P) hosts that function as routers. Users access the Tor network by using a special browserthat allows them to browse anonymously.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-102",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which protocol is exploited by cybercriminals who create malicious iFrames?",
+    "options": [
+      "DHCP",
+      "DNS",
+      "ARP",
+      "HTTP"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.1.4 (Topic 19.1.4)\nAn HTML element known as an inline frame or iFrame allows the browser to load a different web page from another source.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-103",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "After a security monitoring tool identifies a malware attachment entering the network, what is the benefit of performing a retrospective analysis?",
+    "options": [
+      "It can determine which network host was first affected.",
+      "It can identify how the malware originally entered the network.",
+      "A retrospective analysis can help in tracking the behavior of the malware from the identification point forward.",
+      "It can calculate the probability of a future incident."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.1.5 (Topic 19.1.5)\nGeneral security monitoring can identify when a malware attachment enters a network and which host is first infected. Retrospective analysis takes the next step and is the tracking of the behavior of the malware from that point forward.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-104",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which technique is necessary to ensure a private transfer of data using a VPN?",
+    "options": [
+      "encryption",
+      "scalability",
+      "authorization",
+      "virtualization"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.2.3 (Topic 19.2.3)\nConfidential and secure transfers of data with VPNs require data encryption.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-105",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which method is used by some malware to transfer files from infected hosts to a threat actor host?",
+    "options": [
+      "UDP infiltration",
+      "ICMP tunneling",
+      "iFrame injection",
+      "HTTPS traffic encryption"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 9.1.6 (Topic 19.1.6)\nICMP traffic from inside the company is also a threat. Some varieties of malware use ICMP packets to transfer files from infected hosts to threat actors via ICMP tunneling.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-106",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "What is a key difference between the data captured by NetFlow and data captured by Wireshark?",
+    "options": [
+      "NetFlow collects metadata from a network flow whereas Wireshark captures full data packets.",
+      "NetFlow data is analyzed by tcpdump whereas Wireshark data is analyzed by nfdump.",
+      "NetFlow data shows network flow contents whereas Wireshark data shows network flow statistics.",
+      "NetFlow provides transaction data whereas Wireshark provides session data."
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.3.2 (Topic 20.3.2)\nWireshark captures the entire contents of a packet. NetFlow does not. Instead, NetFlow collects metadata, or data about the flow.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-107",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which type of data is used by Cisco Cognitive Intelligence to find malicious activity that has bypassed security controls, or entered through unmonitored channels, and is operating inside an enterprise network?",
+    "options": [
+      "statistical",
+      "session",
+      "alert",
+      "transaction"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.1.4 (Topic 20.1.4)\nCisco Cognitive Intelligence utilizes statistical data for statistical analysis in order to find malicious activity that has bypassed security controls, or entered through unmonitored channels (including removable media), and is operating inside the network of an organization.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-108",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which Cisco appliance can be used to filter network traffic contents to report and deny traffic based on the web server reputation?",
+    "options": [
+      "WSA",
+      "ESA",
+      "ASA",
+      "AVC"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.3.4 (Topic 20.3.4)\nThe Cisco Web Security Appliance (WSA) acts as a web proxy for an enterprise network. WSA can provide many types of logs related to web traffic security including ACL decision logs, malware scan logs, and web reputation filtering logs. The Cisco Email Security Appliance (ESA) is a tool to monitor most aspects of email delivery, system functioning, antivirus, antispam operations, and blacklist and whitelist decisions. The Cisco ASA is a firewall appliance. The Cisco Application Visibility and Control (AVC) system combines multiple technologies to recognize, analyze, and control over 1000 applications.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-109",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "A system administrator runs a file scan utility on a Windows PC and notices a file lsass.exe in the Program Files directory. What should the administrator do?",
+    "options": [
+      "Move it to Program Files (x86) because it is a 32bit application.",
+      "Open the Task Manager, right-click on the lsass process and choose End Task.",
+      "Delete the file because it is probably malware.",
+      "Uninstall the lsass application because it is a legacy application and no longer required by Windows."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.2.1 (Topic 20.2.1)\nOn Windows computers, security logging and security policies enforcement are carried out by the Local Security Authority Subsystem Service (LSASS), running as lsass.exe. It should be running from the Windows\\System32 directory. If a file with this name, or a camouflaged name, such as 1sass.exe, is running or running from another directory, it could be malware.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-110",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "How does a web proxy device provide data loss prevention (DLP) for an enterprise?",
+    "options": [
+      "by functioning as a firewall",
+      "by inspecting incoming traffic for potential exploits",
+      "by checking the reputation of external web servers",
+      "by scanning and logging outgoing traffic"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 10.3.6 (Topic 20.3.6)\nA web proxy device can inspect outgoing traffic as means of data loss prevention (DLP). DLP involves scanning outgoing traffic to detect whether the data that is leaving the enterprise network contains sensitive, confidential, or secret information.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-111",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "multi_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which two services are provided by the NetFlow tool? (Choose two.)",
+    "options": [
+      "network monitoring",
+      "log analysis",
+      "access list monitoring",
+      "QoS configuration",
+      "usage-based network billing"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 10.3.2 (Topic 20.3.2)\nNetFlow efficiently provides an important set of services for IP applications including network traffic accounting, usage-based network billing, network planning, security, denial of service monitoring capabilities, and network monitoring.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-112",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "What information is contained in the options section of a Snort rule?",
+    "options": [
+      "source and destination address",
+      "action to be taken",
+      "text describing the event",
+      "direction of traffic flow"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 11.1.6 (Topic 21.1.6)\nSnort rules consist of two sections, the rules header and the rule options. The rule options section of a snort rule consists of the messages text displayed to describe an alert as well as metadata about the alert.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-113",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "Which classification indicates that an alert is verified as an actual security incident?",
+    "options": [
+      "true negative",
+      "false negative",
+      "false positive",
+      "true positive"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 11.2.2 (Topic 21.2.2)\nAlerts can be classified as follows:\nTrue Positive: The alert has been verified to be an actual security incident.\nFalse Positive: The alert does not indicate an actual security incident. Benign activity that results in a false positive is sometimes referred to as a benign trigger.\nAn alternative situation is that an alert was not generated. The absence of an alert can be classified as follows:\nTrue Negative: No security incident has occurred. The activity is benign.\nFalse Negative: An undetected incident has occurred.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-114",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "single_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "A threat actor has successfully breached the network firewall without being detected by the IDS system. What condition describes the lack of alert?",
+    "options": [
+      "false negative",
+      "true positive",
+      "true negative",
+      "false positive"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 11.2.2 (Topic 21.2.2)\nA false negative is where no alert exists and exploits are not being detected by the security systems that are in place.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-115",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "multi_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "What are two scenarios where probabilistic security analysis is best suited? (Choose two.)",
+    "options": [
+      "when applications that conform to application/networking standards are analyzed",
+      "when random variables create difficulty in knowing with certainty the outcome of any given event",
+      "when each event is the inevitable result of antecedent causes",
+      "when analyzing applications designed to circumvent firewalls",
+      "when analyzing events with the assumption that they follow predefined steps"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 11.2.3 (Topic 21.2.3)\nProbabilistic analysis relies on statistical techniques that are designed to estimate the probability that an event will occur based on the likelihood that prior events will occur.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-116",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-evaluating-security-alerts-answers.html",
+    "type": "multi_choice",
+    "topic": "Evaluating Security Alerts",
+    "subtopic": "Evaluating Security Alerts",
+    "question": "What are the three core functions provided by the Security Onion? (Choose three.)",
+    "options": [
+      "security device management",
+      "full packet capture",
+      "alert analysis",
+      "intrusion detection",
+      "business continuity planning",
+      "threat containment"
+    ],
+    "correct_index": 1,
+    "correct_indices": [
+      1,
+      2,
+      3
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 3 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 11.1.1 (Topic 21.1.1)\nSecurity Onion is an open source suite of Network Security Monitoring (NSM) tools for evaluating cybersecurity alerts. For cybersecurity analysts the Security Onion provides full packet capture, network-based and host-based intrusion detection systems, and alert analysis tools.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-117",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which threat is mitigated through user awareness training and tying security awareness to performance reviews?",
+    "options": [
+      "user-related threats",
+      "physical threats",
+      "device-related threats",
+      "cloud-related threats"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.1.8 (Topic 22.1.8)\nCybersecurity domains provide a framework for evaluating and implementing controls to protect the assets of an organization. Each domain has various countermeasures available to manage threats.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-118",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What is the workforce framework category that includes highly specialized review and evaluation of incoming cybersecurity information to determine if it is useful for intelligence?",
+    "options": [
+      "Analyze",
+      "Oversight and Development",
+      "Securely Provision",
+      "Protect and Defend"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.3.9 (Topic 22.3.9)\nThe “Analyze” category of the workforce framework includes specialty areas responsible for highly specialized review and evaluation of incoming cybersecurity information to determine its usefulness.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-119",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "A breach occurs in a company that processes credit card information. Which industry specific law governs credit card data protection?",
+    "options": [
+      "SOX",
+      "GLBA",
+      "ECPA",
+      "PCI DSS"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.2.9 (Topic 22.2.9)\nTopic The Payment Card Industry Data Security Standard (PCI DSS) governs how to protect credit card data as merchants and banks exchange transactions.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-120",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "As part of HR policy in a company, an individual may opt-out of having information shared with any third party other than the employer. Which law protects the privacy of personal shared information?",
+    "options": [
+      "SOX",
+      "PCI",
+      "FIRPA",
+      "GLBA"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 1.2.9 (Topic 22.2.9)\nThe Gramm-Leach-Bliley Act (GLBA) includes privacy provisions for individuals and provides opt-out methods to restrict information sharing with third-party firms.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-121",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What type of network security test can detect and report changes made to network systems?",
+    "options": [
+      "integrity checking",
+      "network scanning",
+      "penetration testing",
+      "vulnerability scanning"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.3 (Topic 23.2.3)\nIntegrity checking is used to detect and report changes made to systems. Vulnerability scanning is used to find weaknesses and misconfigurations on network systems. Network scanning is used to discover available resources on the network.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-122",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "A security professional is asked to perform an analysis of the current state of a company network. What tool would the security professional use to scan the network only for security risks?",
+    "options": [
+      "pentest",
+      "malware",
+      "packet analyzer",
+      "vulnerability scanner"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.1.1 (Topic 23.1.1)\nVulnerability scanners are commonly used to scan for the following vulnerabilities:\nUse of default passwords or common passwords\nMissing patches\nOpen ports\nMisconfiguration of operating systems and software\nActive IP addresses",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-123",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What information does the SIEM network security management tool provide to network administrators?",
+    "options": [
+      "real time reporting and analysis of security events",
+      "a map of network systems and services",
+      "assessment of system security configurations",
+      "detection of open TCP and UDP ports"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.3.4 (Topic 23.3.4)\nSIEM, which is a combination of Security Information Management and Security Event Management products, is used for forensic analysis and provides real-time reporting of security events.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-124",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What type of network security test uses simulated attacks to determine the feasibility of an attack as well as the possible consequences if the attack occurs?",
+    "options": [
+      "integrity checking",
+      "penetration testing",
+      "vulnerability scanning",
+      "network scanning"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.2.3 (Topic 23.2.3)\nThere are many tests that are used by security specialists to assess the status of a system. They include the following:\n- penetration testing to determine the feasibility of attacks\n- network scanning to scan for and identify open TCP ports\n- integrity checking to check for changes that have occurred in the system\n- vulnerability scanning to detect potential weaknesses in systems",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-125",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What network testing tool would an administrator use to assess and validate system configurations against security policies and compliance standards?",
+    "options": [
+      "Nessus",
+      "Tripwire",
+      "L0phtcrack",
+      "Metasploit"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 2.3.1 (Topic 23.3.1)\nTripwire – This tool assesses and validates IT configurations against internal policies, compliance standards, and security best practices.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-126",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which statement describes Trusted Automated Exchange of Indicator Information (TAXII)?",
+    "options": [
+      "It is a dynamic database of real-time vulnerabilities.",
+      "It is a signature-less engine utilizing stateful attack analysis to detect zero-day threats.",
+      "It is the specification for an application layer protocol that allows the communication of CTI over HTTPS.",
+      "It is a set of specifications for exchanging cyber threat information between organizations."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.5 (Topic 24.2.5)\nTrusted Automated Exchange of Indicator Information (TAXII) is the specification for an application layer protocol that allows the communication of CTI over HTTPS. TAXII is designed to support Structured Threat Information Expression (STIX).",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-127",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "How does AIS address a newly discovered threat?",
+    "options": [
+      "by creating response strategies against the new threat",
+      "by enabling real-time exchange of cyberthreat indicators with U.S. Federal Government and the private sector",
+      "by mitigating the attack with active response defense mechanisms",
+      "by advising the U.S. Federal Government to publish internal response strategies"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.3 (Topic 24.2.3)\nAIS responds to a new threat as soon as it is recognized by immediately sharing it with U.S. Federal Government and the private sector to help them protect their networks against that particular threat.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-128",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which organization defines unique CVE Identifiers for publicly known information-security vulnerabilities that make it easier to share data?",
+    "options": [
+      "FireEye",
+      "DHS",
+      "Cisco Talos",
+      "MITRE"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 3.2.4 (Topic 24.2.4)\nThe United States government sponsored the MITRE Corporation to create and maintain a catalog of known security threats called Common Vulnerabilities and Exposures (CVE). The CVE serves as a dictionary of common names (i.e., CVE Identifiers) for publicly known cybersecurity vulnerabilities.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-129",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "In addressing an identified risk, which strategy aims to decrease the risk by taking measures to reduce vulnerability?",
+    "options": [
+      "risk sharing",
+      "risk retention",
+      "risk reduction",
+      "risk avoidance"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.1 (Topic 25.3.1)\nThere are four potential strategies for responding to risks that have been identified:\nRisk avoidance – Stop performing the activities that create risk.\nRisk reduction – Decrease the risk by taking measures to reduce vulnerability.\nRisk sharing – Shift some of the risk to other parties.\nRisk retention – Accept the risk and its consequences.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-130",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which step in the Vulnerability Management Life Cycle determines a baseline risk profile to eliminate risks based on asset criticality, vulnerability threat, and asset classification?",
+    "options": [
+      "verify",
+      "assess",
+      "discover",
+      "prioritize assets"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.3 (Topic 25.3.3)\nThe steps in the Vulnerability Management Life Cycle include these:Discover – inventory all assets across the network and identify host details, including operating systems and open services, to identify vulnerabilities\nPrioritize assets – categorize assets into groups or business units, and assign a business value to asset groups based on their criticality to business operations\nAssess – determine a baseline risk profile to eliminate risks based on asset criticality, vulnerability threats, and asset classification\nReport – measure the level of business risk associated with assets according to security policies. Document a security plan, monitor suspicious activity, and describe known vulnerabilities.\nRemediate – prioritize according to business risk and fix vulnerabilities in order of risk\nVerify – verify that threats have been eliminated through follow-up audits",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-131",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "When establishing a network profile for an organization, which element describes the time between the establishment of a data flow and its termination?",
+    "options": [
+      "total throughput",
+      "bandwidth of the Internet connection",
+      "routing protocol convergence",
+      "session duration"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.1.1 (Topic 25.1.1)\nA network profile should include some important elements, such as the following:\nTotal throughput – the amount of data passing from a given source to a given destination in a given period of time\nSession duration – the time between the establishment of a data flow and its termination\nPorts used – a list of TCP or UDP processes that are available to accept data\nCritical asset address space – the IP addresses or the logical location of essential systems or data",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-132",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which security management plan specifies a component that involves tracking the location and configuration of networked devices and software across an enterprise?",
+    "options": [
+      "asset management",
+      "patch management",
+      "vulnerability management",
+      "risk management"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.4 (Topic 25.3.4)\nAsset management involves tracking the location and configuration of networked devices and software across an enterprise.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-133",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "A security analyst is investigating a cyber attack that began by compromising one file system through a vulnerability in a custom software application. The attack now appears to be affecting additional file systems under the control of another security authority. Which CVSS v3.0 base exploitability metric score is increased by this attack characteristic?",
+    "options": [
+      "user interaction",
+      "privileges required",
+      "attack complexity",
+      "scope"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.2.3 (Topic 25.2.3)\nThe scope metric is impacted by an exploited vulnerability that can affect resources beyond the authorized privileges of the vulnerable component or that are managed by a different security authority.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-134",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "What are the steps in the vulnerability management life cycle?",
+    "options": [
+      "plan, do, act, check",
+      "identify, protect, detect, respond, recover",
+      "detect, analyze, recover, respond",
+      "discover, prioritize assets, assess, report, remediate, verify"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 4.3.3 (Topic 25.3.3)\nThere are six steps in the vulnerability management life cycle:\nDiscover\nPrioritize assets\nAssess\nReport\nRemediate\nVerify",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-135",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Why would an organization perform a quantitative risk analysis for network security threats?",
+    "options": [
+      "so that management has documentation about the number of security attacks that have occurred within a particular time period",
+      "so that management can determine the number of network devices needed to inspect, analyze, and protect the corporate resources",
+      "so that the organization knows the top areas where network security holes exist",
+      "so that the organization can focus resources where they are most needed"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.4 (Topic 26.2.4)\nQuantitative risk analysis takes the top threats, assigns a cost value to each threat if it actually occurred, and orders the list from most expensive to least expensive. This priority list allows management to determine where to apply current resources to the threat or threats that would cost the most to the organization. The quantitative risk analysis is based on cost, but this should not be the only criterion applied when, for example, evaluating a system that provides or involves national security.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-136",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "The team is in the process of performing a risk analysis on the database services. The information collected includes the initial value of these assets, the threats to the assets and the impact of the threats. What type of risk analysis is the team performing by calculating the annual loss expectancy?",
+    "options": [
+      "protection analysis",
+      "qualitative analysis",
+      "loss analysis",
+      "quantitative analysis"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.4 (Topic 26.2.4)\nA qualitative or quantitative risk analysis is used to identify and prioritize threats to the organization.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-137",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Based on the risk management process, what should the cybersecurity team do as the next step when a cybersecurity risk is identified?",
+    "options": [
+      "Frame the risk.",
+      "Monitor the risk.",
+      "Respond to the risk.",
+      "Assess the risk."
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.1.4 (Topic 26.1.4)\nRisk management is a formal process that reduces the impact of threats and vulnerabilities. The process involves four general steps:\n- Frame the risk - Identify the threats throughout the organization that increase risk.\n- Assess the risk - Once a risk has been identified, it is assessed and analyzed to determine the severity that the threat poses.\n- Respond to the risk - Develop an action plan to reduce overall organization risk exposure. Management should rank and prioritize threats and a team determines how to respond to each threat.\n- Monitor the risk - Continuously review risk reductions due to elimination, mitigation and transfer actions.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-138",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "In which situation would a detective control be warranted?",
+    "options": [
+      "after the organization has experienced a breach in order to restore everything back to a normal state",
+      "when the organization needs to repair damage",
+      "when the organization needs to look for prohibited activity",
+      "when the organization cannot use a guard dog, so it is necessary to consider an alternative"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.3.2 (Topic 26.3.2)\nAccess control prevents an unauthorized user from gaining access to sensitive data and networked systems. There are several technologies used to implement effective access control strategies.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-139",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which risk mitigation strategies include outsourcing services and purchasing insurance?",
+    "options": [
+      "transfer",
+      "acceptance",
+      "reduction",
+      "avoidance"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.7 (Topic 26.2.7)\nRisk mitigation lessens the exposure of an organization to threats and vulnerabilities by transferring, accepting, avoiding, or taking an action to reduce risk.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-140",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "single_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "In quantitative risk analysis, what term is used to represent the degree of destruction that would occur if an event took place?",
+    "options": [
+      "exposure factor",
+      "single loss expectancy",
+      "annualized rate of occurrence",
+      "annualized loss expectancy"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 5.2.4 (Topic 26.2.4)\nOf the formulas used in quantitative risk analysis, exposure factor is used to estimate the degree of destruction that could occur from an event such as flooding or data entry error.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-141",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-vulnerability-assessment-and-risk-management-answers.html",
+    "type": "multi_choice",
+    "topic": "Vulnerability & Risk Management",
+    "subtopic": "Vulnerability & Risk Management",
+    "question": "Which two values are required to calculate annual loss expectancy? (Choose two.)",
+    "options": [
+      "annual rate of occurrence",
+      "asset value",
+      "frequency factor",
+      "exposure factor",
+      "single loss expectancy",
+      "quantitative loss value"
+    ],
+    "correct_index": 0,
+    "correct_indices": [
+      0,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 5.2.4 (Topic 26.2.4)\nSingle loss expectancy, annualized rate of occurrence, and annualized loss expectancy are used in a quantitative risk analysis",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-142",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which type of data would be considered an example of volatile data?",
+    "options": [
+      "temp files",
+      "web browser cache",
+      "memory registers",
+      "log files"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.6 (Topic 27.1.6)\nVolatile data is data stored in memory such as registers, cache, and RAM, or it is data that exists in transit. Volatile memory is lost when the computer loses power.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-143",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Keeping data backups offsite is an example of which type of disaster recovery control?",
+    "options": [
+      "preventive",
+      "corrective",
+      "detective",
+      "management"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.5.5 (Topic 27.5.5)\nA disaster recovery plan enables an organization to prepare for potential disasters and minimize the resulting downtime.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-144",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which NIST-defined incident response stakeholder is responsible for coordinating incident response with other stakeholders and minimizing the damage of an incident?",
+    "options": [
+      "management",
+      "IT support",
+      "the legal department",
+      "human resources"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.4.3 (Topic 27.4.3)\nThe management team creates the policies, designs the budget, and is in charge of staffing all departments. Management is also responsible for coordinating the incident response with other stakeholders and minimizing the damage of an incident.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-145",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "What type of exercise interrupts services to verify that all aspects of a business continuity plan are able to respond to a certain type of incident?",
+    "options": [
+      "Tabletop exercise",
+      "Functional test",
+      "Operational exercise"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.5.10 (Topic 27.5.10)\nOperational exercises: At the most extreme are full operational exercises, or simulations. These are designed to interrupt services to verify that all aspects of a plan are in place and sufficient to respond to the type of incident that is being simulated.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-146",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "What is a chain of custody?",
+    "options": [
+      "the disciplinary measures an organization may perform if an incident is caused by an employee",
+      "the documentation surrounding the preservation of evidence related to an incident",
+      "a plan ensuring that each party involved in an incident response understands how to collect evidence",
+      "a list of all of the stakeholders that were exploited by an attacker"
+    ],
+    "correct_index": 1,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.7 (Topic 27.1.7)\nA chain of custody refers to the documentation of evidence collected about an incident that is used by authorities during an investigation.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-147",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "According to the Cyber Kill Chain model, after a weapon is delivered to a targeted system, what is the next step that a threat actor would take?",
+    "options": [
+      "installation",
+      "action on objectives",
+      "exploitation",
+      "weaponization"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.5 (Topic 27.2.5)\nThe Cyber Kill Chain specifies seven steps (or phases) and sequences that a threat actor must complete to accomplish an attack:\n- Reconnaissance – The threat actor performs research, gathers intelligence, and selects targets.\n- Weaponization – The threat actor uses the information from the reconnaissance phase to develop a weapon against specific targeted systems.\n- Delivery – The weapon is transmitted to the target using a delivery vector.\n- Exploitation – The threat actor uses the weapon delivered to break the vulnerability and gain control of the target.\n- Installation – The threat actor establishes a back door into the system to allow for continued access to the target.\n- Command and Control (CnC) – The threat actor establishes command and control (CnC) with the target system.\n- Action on Objectives – The threat actor is able to take action on the target system, thus achieving the original objective.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-148",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "In which step of the NIST incident response process does the CSIRT perform an analysis to determine which networks, systems, or applications are affected; who or what originated the incident; and how the incident is occurring?",
+    "options": [
+      "detection",
+      "attacker identification",
+      "scoping",
+      "incident notification"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.4.6 (Topic 27.4.6)\nIn the detection and analysis phase of the NIST incident response process life cycle, the CSIRT should immediately perform an initial analysis to determine the scope of the incident, such as which networks, systems, or applications are affected; who or what originated the incident; and how the incident is occurring.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-149",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which task describes threat attribution?",
+    "options": [
+      "obtaining the most volatile evidence",
+      "reporting the incident to the proper authorities",
+      "evaluating the server alert data",
+      "determining who is responsible for the attack"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.9 (Topic 27.1.9)\nThreat attribution refers to determining the individual, organization, or nation responsible for a successful intrusion or attack incident. The security investigation team correlates all the evidence in order to identify commonalities between tactics, techniques, and procedures (TPPs) for known and unknown threat actors.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-150",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which type of controls restore the system after a disaster or an event?",
+    "options": [
+      "Preventive controls",
+      "Detective controls",
+      "Corrective controls"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.5.5 (Topic 27.5.5)\nCorrective measures include controls that restore the system after a disaster or an event.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-151",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "multi_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "A company is applying the NIST.SP800-61 r2 incident handling process to security events. What are two examples of incidents that are in the category of precursor? (Choose two.)",
+    "options": [
+      "a host that has been verified as infected with malware",
+      "multiple failed logins from an unknown source",
+      "an IDS alert message being sent",
+      "log entries that show a response to a port scan",
+      "a newly-discovered vulnerability in Apache web servers"
+    ],
+    "correct_index": 3,
+    "correct_indices": [
+      3,
+      4
+    ],
+    "hint": "В этом вопросе нужно выбрать ровно 2 правильных варианта ответа.",
+    "formula": "",
+    "solution": "Topic 6.4.6 (Topic 27.4.6)\nAs an incident category, the precursor is a sign that an incident might occur in the future. Examples of precursors are log entries that show a response to a port scan or a newly-discovered vulnerability in web servers using Apache.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-152",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "What will a threat actor do to create a back door on a compromised target according to the Cyber Kill Chain model?",
+    "options": [
+      "Add services and autorun keys.",
+      "Open a two-way communications channel to the CnC infrastructure.",
+      "Obtain an automated tool to deliver the malware payload.",
+      "Collect and exfiltrate data."
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.6 (Topic 27.2.6)\nOnce a target system is compromised, the threat actor will establish a back door into the system to allow for continued access to the target. Adding services and autorun keys is a way to create a point of persistent access.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-153",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "What is the objective the threat actor in establishing a two-way communication channel between the target system and a CnC infrastructure?",
+    "options": [
+      "to allow the threat actor to issue commands to the software that is installed on the target",
+      "to steal network bandwidth from the network where the target is located",
+      "to send user data stored on the target to the threat actor",
+      "to launch a buffer overflow attack"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.7 (Topic 27.2.7)\nIn the command and control phase of the Cyber Kill Chain, the threat actor establishes command and control (CnC) with the target system. With the two-way communication channel, the threat actor is able to issue commands to the malware software installed on the target.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-154",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which type of evidence supports an assertion based on previously obtained evidence?",
+    "options": [
+      "best evidence",
+      "direct evidence",
+      "indirect evidence",
+      "corroborating evidence"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.4 (Topic 27.1.4)\nCorroborating evidence is evidence that supports a proposition already supported by initial evidence, therefore confirming the original proposition. Circumstantial evidence is evidence other than first-hand accounts of events provided by witnesses.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-155",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "What is specified in the plan element of the NIST incident response plan?",
+    "options": [
+      "metrics for measuring the incident response capability and effectiveness",
+      "incident handling based on the mission of the organization",
+      "organizational structure and the definition of roles, responsibilities, and levels of authority",
+      "priority and severity ratings of incidents"
+    ],
+    "correct_index": 0,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.4.1 (Topic 27.4.1)\nNIST recommends creating policies, plans, and procedures for establishing and maintaining a CSIRC. One component of the plan element is to develop metrics for measuring the incident response capability and its effectiveness.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-156",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "A cybersecurity analyst has been called to a crime scene that contains several technology items including a computer. Which technique will be used so that the information found on the computer can be used in court?",
+    "options": [
+      "log collection",
+      "Tor",
+      "rootki",
+      "unaltered disk image"
+    ],
+    "correct_index": 3,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.8 (Topic 27.1.8)\nA normal file copy does not recover all data on a storage device so an unaltered disk image is commonly made. An unaltered disk image preserves the original evidence, thus preventing inadvertent alteration during the discovery phase. It also allows recreation of the original evidence.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-157",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "According to NIST, which step in the digital forensics process involves identifying potential sources of forensic data, its acquisition, handling, and storage?",
+    "options": [
+      "reporting",
+      "examination",
+      "collection",
+      "analysis"
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.1.2 (Topic 27.1.2)\nNIST describes the digital forensics process as involving the following four steps:\n* Collection – the identification of potential sources of forensic data and acquisition, handling, and storage of that data.\n* Examination – assessing and extracting relevant information from the collected data. This may involve decompression or decryption of the data.\n* Analysis – drawing conclusions from the data. Salient features, such as people, places, times, events, and so on should be documented.\n* Reporting – preparing and presenting information that resulted from the analysis. Reporting should be impartial and alternative explanations should be offered if appropriate.",
+    "verification_status": "verified_independently"
+  },
+  {
+    "id": "INFSEC-158",
+    "parent_id": null,
+    "source": "https://itexamanswers.net/checkpoint-exam-incident-response-answers.html",
+    "type": "single_choice",
+    "topic": "Incident Response",
+    "subtopic": "Incident Response",
+    "question": "Which activity is typically performed by a threat actor in the installation phase of the Cyber Kill Chain?",
+    "options": [
+      "Obtain an automated tool to deliver the malware payload.",
+      "Harvest email addresses of user accounts.",
+      "Install a web shell on the target web server for persistent access.",
+      "Open a two-way communication channel to the CnC infrastructure."
+    ],
+    "correct_index": 2,
+    "hint": "Внимательно оцени формулировку и выбери наиболее точный вариант по теме модуля.",
+    "formula": "",
+    "solution": "Topic 6.2.6 (Topic 27.2.6)\nIn the installation phase of the Cyber Kill Chain, the threat actor establishes a back door into the system to allow for continued access to the target.",
+    "verification_status": "verified_independently"
+  }
+]

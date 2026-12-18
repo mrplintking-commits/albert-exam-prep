@@ -1,3 +1,4 @@
+import { isAnswerProvided } from '../domain/attempts'
 import type { Attempt } from '../domain/types'
 
 interface QuestionNavigatorProps {
@@ -12,7 +13,7 @@ export function QuestionNavigator({ attempt, onNavigate, compact = false }: Ques
       <div className="grid grid-cols-5 gap-2 sm:grid-cols-6 lg:grid-cols-4">
         {attempt.questionIds.map((id, index) => {
           const current = index === attempt.currentIndex
-          const answered = attempt.answers[id] !== null && attempt.answers[id] !== undefined
+          const answered = isAnswerProvided(attempt.answers[id])
           const state = current ? 'current' : answered ? 'answered' : 'unanswered'
           const base = 'grid size-11 place-items-center rounded-xl text-sm font-semibold transition'
           const color = current

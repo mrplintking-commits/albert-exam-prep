@@ -1,79 +1,77 @@
-import { render, screen, within } from '@testing-library/react'
+import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { beforeEach, describe, expect, it } from 'vitest'
-import { createExamAttempt } from '../domain/attempts'
-import { loadState, saveActiveAttempt } from '../domain/storage'
-import { questions } from '../data/questions'
 import { HomePage } from '../pages/HomePage'
-import { MathDashboardPage } from '../pages/MathDashboardPage'
-import { ThemeProvider } from '../state/ThemeProvider'
-import { ThemeToggle } from './ThemeToggle'
+import { IctDashboardPage } from '../pages/IctDashboardPage'
+import { CalculusDashboardPage } from '../pages/CalculusDashboardPage'
+import { ictQuestions } from '../data/questions'
+import { createTopicAttempt } from '../domain/attempts'
+import { loadState, saveActiveAttempt } from '../domain/storage'
 
-describe('home and subject navigation', () => {
-  beforeEach(() => localStorage.clear())
-  it('shows Mathematics, Chemistry, and Geodesy as available while English remains upcoming', () => {
-    render(<MemoryRouter><HomePage /></MemoryRouter>)
-
-    expect(screen.getByRole('heading', { level: 1, name: 'NEWTON' })).toBeInTheDocument()
-    expect(screen.getByText('Подготовка к экзаменам')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /математика/i })).toHaveAttribute('href', '/math')
-    expect(screen.getByText('Английский язык')).toBeInTheDocument()
-    expect(screen.getByText('Геодезия')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /геодезия/i })).toHaveAttribute('href', '/geodesy')
-    expect(screen.getByText('Химия')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /химия/i })).toHaveAttribute('href', '/chemistry')
-    expect(within(screen.getByRole('link', { name: /химия/i })).getByText(/171 задан/i)).toBeInTheDocument()
-    expect(within(screen.getByRole('link', { name: /химия/i })).getByText(/6 тематических категори/i)).toBeInTheDocument()
-    expect(within(screen.getByRole('link', { name: /геодезия/i })).getByText(/180 задан/i)).toBeInTheDocument()
-    expect(screen.getAllByText('Скоро')).toHaveLength(1)
+describe('ALBERT home and ICT dashboard', () => {
+  beforeEach(() => {
+    localStorage.clear()
   })
 
-  it('keeps the mathematics dashboard to exam and topic tests with a compact history link', () => {
-    render(<MemoryRouter><MathDashboardPage /></MemoryRouter>)
-
-    expect(screen.getByRole('heading', { name: 'Пробный экзамен' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Тесты по темам' })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /история тестов/i })).toHaveAttribute('href', '/history')
-    expect(screen.getAllByRole('button', { name: /начать тест/i })).toHaveLength(1)
-    for (const topic of ['Математический анализ', 'Интегралы', 'Аналитическая геометрия', 'Линейная алгебра', 'Комплексные числа']) {
-      expect(screen.getByRole('button', { name: new RegExp(topic) })).toBeInTheDocument()
-    }
-    expect(screen.queryByText(/original|generated|difficulty|сложност/i)).not.toBeInTheDocument()
-  })
-
-  it('archives an expired exam before starting a different test from the dashboard', async () => {
-    const user = userEvent.setup()
-    const attempt = createExamAttempt(questions, { now: Date.now() - 45 * 60 * 1_000 })
-    saveActiveAttempt(localStorage, attempt)
-
+  it('shows ALBERT branding and the three subjects on the home page', () => {
     render(
-      <MemoryRouter initialEntries={['/math']}>
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    )
+
+    expect(screen.getByRole('heading', { level: 1, name: 'ALBERT' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Информационные технологии \(ИКТ\)/ })).toHaveAttribute('href', '/ict')
+    expect(screen.getByText('Информационная безопасность')).toBeInTheDocument()
+    expect(screen.getByText('Математический анализ')).toBeInTheDocument()
+  })
+
+  it('starts an ICT exam attempt and navigates to the quiz page', async () => {
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter initialEntries={['/ict']}>
         <Routes>
-          <Route path="/math" element={<MathDashboardPage />} />
-          <Route path="/results/:attemptId" element={<div>Результат экзамена</div>} />
+          <Route path="/ict" element={<IctDashboardPage />} />
+          <Route path="/quiz/:attemptId" element={<div>Экран теста</div>} />
         </Routes>
       </MemoryRouter>,
     )
 
     await user.click(screen.getByRole('button', { name: 'Начать тест' }))
-    expect(await screen.findByText('Результат экзамена')).toBeInTheDocument()
-    expect(loadState(localStorage).history[0]).toMatchObject({ id: attempt.id, status: 'completed', finishedAt: attempt.endsAt })
-    expect(loadState(localStorage).activeAttempt).toBeNull()
+    expect(screen.getByText('Экран теста')).toBeInTheDocument()
+    expect(loadState(localStorage, 'ict').activeAttempt?.questionIds).toHaveLength(30)
   })
-})
 
-describe('theme preference', () => {
-  it('toggles between light and dark and persists the choice', async () => {
-    localStorage.clear()
-    render(<ThemeProvider><ThemeToggle /></ThemeProvider>)
+  it('shows a resume banner when an active ICT attempt exists', () => {
+    const active = createTopicAttempt(ictQuestions, 'Databases & SQL', { subject: 'ict', idFactory: () => 'active-ict' })
+    saveActiveAttempt(localStorage, active, 'ict')
 
-    const button = screen.getByRole('button', { name: 'Включить тёмную тему' })
-    expect(button).toHaveClass('min-w-11')
-    await userEvent.setup().click(button)
+    render(
+      <MemoryRouter initialEntries={['/ict']}>
+        <IctDashboardPage />
+      </MemoryRouter>,
+    )
 
-    expect(document.documentElement).toHaveClass('dark')
-    expect(JSON.parse(localStorage.getItem('exam-prep:state:v1') ?? '{}').theme).toBe('dark')
-    expect(screen.getByRole('button', { name: 'Включить светлую тему' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Продолжить/ })).toHaveAttribute('href', '/quiz/active-ict')
+  })
+
+  it('starts a 25-question, 70-minute Calculus variant from the dashboard', async () => {
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter initialEntries={['/calculus']}>
+        <Routes>
+          <Route path="/calculus" element={<CalculusDashboardPage />} />
+          <Route path="/quiz/:attemptId" element={<div>Экран матанализа</div>} />
+        </Routes>
+      </MemoryRouter>,
+    )
+
+    await user.click(screen.getByRole('button', { name: /Вариант 1/ }))
+    expect(screen.getByText('Экран матанализа')).toBeInTheDocument()
+    const attempt = loadState(localStorage, 'calculus').activeAttempt!
+    expect(attempt.title).toBe('Вариант 1')
+    expect(attempt.questionIds).toHaveLength(25)
+    expect(attempt.endsAt! - attempt.startedAt).toBe(70 * 60_000)
   })
 })

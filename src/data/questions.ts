@@ -1,26 +1,32 @@
-import questionData from './questions.json'
-import chemistryQuestionData from './chemistry-questions.json'
-import geodesyQuestionData from './geodesy-questions.json'
-import type { Question } from '../domain/types'
+import ictQuestionData from './ict-questions.json'
+import infsecQuestionData from './infsec-questions.json'
+import calculusQuestionData from './calculus-questions.json'
+import type { Question, Subject } from '../domain/types'
 
-export const questions = questionData as Question[]
-export const chemistryQuestions = chemistryQuestionData as Question[]
-export const geodesyQuestions = geodesyQuestionData as Question[]
-export const questionsBySubject = {
-  math: questions,
-  chemistry: chemistryQuestions,
-  geodesy: geodesyQuestions,
+export const ictQuestions = ictQuestionData as Question[]
+export const infsecQuestions = infsecQuestionData as Question[]
+export const calculusQuestions = calculusQuestionData as Question[]
+
+export const questionsBySubject: Record<Subject, Question[]> = {
+  ict: ictQuestions,
+  infsec: infsecQuestions,
+  calculus: calculusQuestions,
 }
-export const questionsById = new Map(questions.map((question) => [question.id, question]))
-export const chemistryQuestionsById = new Map(chemistryQuestions.map((question) => [question.id, question]))
-export const geodesyQuestionsById = new Map(geodesyQuestions.map((question) => [question.id, question]))
 
-export function getQuestionsForSubject(subject: 'math' | 'chemistry' | 'geodesy'): Question[] {
+export const ictQuestionsById = new Map(ictQuestions.map((question) => [question.id, question]))
+export const infsecQuestionsById = new Map(infsecQuestions.map((question) => [question.id, question]))
+export const calculusQuestionsById = new Map(calculusQuestions.map((question) => [question.id, question]))
+
+const questionMapsBySubject: Record<Subject, Map<string, Question>> = {
+  ict: ictQuestionsById,
+  infsec: infsecQuestionsById,
+  calculus: calculusQuestionsById,
+}
+
+export function getQuestionsForSubject(subject: Subject): Question[] {
   return questionsBySubject[subject]
 }
 
-export function getQuestionMapForSubject(subject: 'math' | 'chemistry' | 'geodesy'): Map<string, Question> {
-  if (subject === 'chemistry') return chemistryQuestionsById
-  if (subject === 'geodesy') return geodesyQuestionsById
-  return questionsById
+export function getQuestionMapForSubject(subject: Subject): Map<string, Question> {
+  return questionMapsBySubject[subject]
 }

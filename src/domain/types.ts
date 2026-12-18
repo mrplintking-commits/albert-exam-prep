@@ -2,14 +2,17 @@ export interface Question {
   id: string
   parent_id?: string | null
   source: string
+  variant?: number
   type: string
   topic: string
   subtopic: string
   duplicate_group_id?: string | null
   difficulty?: number | string
+  image?: string
   question: string
   options: string[]
   correct_index: number
+  correct_indices?: number[]
   hint: string
   formula: string
   solution: string
@@ -18,7 +21,9 @@ export interface Question {
 
 export type AttemptMode = 'exam' | 'topic' | 'retry'
 export type AttemptStatus = 'active' | 'completed'
-export type Subject = 'math' | 'chemistry' | 'geodesy'
+export type Subject = 'ict' | 'infsec' | 'calculus'
+
+export type AttemptAnswer = number | number[] | null
 
 export interface Attempt {
   id: string
@@ -28,7 +33,7 @@ export interface Attempt {
   topic: string | null
   questionIds: string[]
   optionOrders: Record<string, number[]>
-  answers: Record<string, number | null>
+  answers: Record<string, AttemptAnswer>
   currentIndex: number
   startedAt: number
   endsAt: number | null

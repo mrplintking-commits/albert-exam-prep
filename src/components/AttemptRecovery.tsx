@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { isAttemptExpired } from '../domain/attempts'
 import { completeAttempt, loadActiveAttempt } from '../domain/storage'
+import { DEFAULT_SUBJECT, getSubjectMeta, SUBJECTS } from '../domain/subjects'
 import type { Subject } from '../domain/types'
 
 export function AttemptRecovery() {
@@ -11,16 +12,13 @@ export function AttemptRecovery() {
   useEffect(() => {
     const recoverExpiredAttempt = () => {
       const routeAttemptId = location.pathname.match(/^\/quiz\/([^/]+)/)?.[1]
-      const chemistryRouteAttempt = routeAttemptId
-        ? loadActiveAttempt(window.localStorage, 'chemistry')?.id === routeAttemptId
-        : false
-      const geodesyRouteAttempt = routeAttemptId
-        ? loadActiveAttempt(window.localStorage, 'geodesy')?.id === routeAttemptId
-        : false
-      const currentSubject: Subject = location.pathname.startsWith('/chemistry') || chemistryRouteAttempt
-        ? 'chemistry'
-        : location.pathname.startsWith('/geodesy') || geodesyRouteAttempt ? 'geodesy' : 'math'
-      for (const subject of ['math', 'chemistry', 'geodesy'] satisfies Subject[]) {
+      const routeAttemptSubject = routeAttemptId
+        ? SUBJECTS.find((subject) => loadActiveAttempt(window.localStorage, subject)?.id === routeAttemptId)
+        : undefined
+      const pathSubject = SUBJECTS.find((subject) => location.pathname.startsWith(getSubjectMeta(subject).path))
+      const currentSubject: Subject = routeAttemptSubject ?? pathSubject ?? DEFAULT_SUBJECT
+
+      for (const subject of SUBJECTS) {
         const attempt = loadActiveAttempt(window.localStorage, subject)
         if (!attempt || !isAttemptExpired(attempt)) continue
         const next = completeAttempt(window.localStorage, {

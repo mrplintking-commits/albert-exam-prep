@@ -1,6 +1,7 @@
 import { ChevronRight } from 'lucide-react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { loadState } from '../domain/storage'
+import { getSubjectMeta, SUBJECTS } from '../domain/subjects'
 import type { Subject } from '../domain/types'
 import { ThemeToggle } from './ThemeToggle'
 
@@ -8,18 +9,15 @@ export function AppShell() {
   const location = useLocation()
   const attemptId = location.pathname.match(/^\/(?:quiz|results)\/([^/]+)/)?.[1]
   const attemptSubject = attemptId
-    ? (['math', 'chemistry', 'geodesy'] as Subject[]).find((subject) => {
+    ? SUBJECTS.find((subject) => {
       const state = loadState(window.localStorage, subject)
       return state.activeAttempt?.id === attemptId || state.history.some((attempt) => attempt.id === attemptId)
     })
     : undefined
-  const sectionSubject = location.pathname.startsWith('/chemistry')
-    ? 'Химия'
-    : location.pathname.startsWith('/geodesy')
-      ? 'Геодезия'
-      : location.pathname.startsWith('/math') || location.pathname.startsWith('/history') || attemptSubject === 'math'
-        ? 'Математика'
-        : attemptSubject === 'chemistry' ? 'Химия' : attemptSubject === 'geodesy' ? 'Геодезия' : null
+
+  const pathSubject: Subject | undefined = SUBJECTS.find((subject) => location.pathname.startsWith(getSubjectMeta(subject).path))
+  const resolvedSubject = pathSubject ?? (location.pathname.startsWith('/history') ? 'ict' : attemptSubject)
+  const sectionSubject = resolvedSubject ? getSubjectMeta(resolvedSubject).title : null
 
   return (
     <div className="app-shell flex min-h-screen flex-col">
@@ -27,12 +25,12 @@ export function AppShell() {
         <div className="page-container flex h-[68px] items-center justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
             <Link aria-label="Главная" className="flex min-h-11 items-center gap-2 rounded-xl pr-1" to="/">
-              <img className="size-9 shrink-0 rounded-xl object-contain" src="/newton-512.png" alt="" aria-hidden="true" />
-              <span className="text-base font-semibold tracking-tight">NEWTON</span>
+              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-blue-600 text-base font-bold text-white dark:bg-blue-500" aria-hidden="true">A</span>
+              <span className="text-base font-semibold tracking-tight">ALBERT</span>
             </Link>
             {sectionSubject && (
-              <span className="hidden items-center gap-1 text-sm text-[var(--muted)] sm:flex" aria-label={`Раздел ${sectionSubject}`}>
-                <ChevronRight size={15} aria-hidden="true" /> {sectionSubject}
+              <span className="hidden items-center gap-1 truncate text-sm text-[var(--muted)] sm:flex" aria-label={`Раздел ${sectionSubject}`}>
+                <ChevronRight size={15} className="shrink-0" aria-hidden="true" /> <span className="truncate">{sectionSubject}</span>
               </span>
             )}
           </div>
@@ -41,7 +39,7 @@ export function AppShell() {
       </header>
       <Outlet />
       <footer className="page-container mt-auto border-t border-[var(--line)] py-6 text-center text-xs text-[var(--muted)]">
-        NEWTON · Все результаты сохраняются на этом устройстве
+        ALBERT · Все результаты сохраняются на этом устройстве
       </footer>
     </div>
   )

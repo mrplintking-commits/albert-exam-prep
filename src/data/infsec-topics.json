@@ -1,0 +1,51 @@
+[
+  {
+    "id": "infsec-1",
+    "label": "Network Security",
+    "storedTopic": "Network Security",
+    "description": "Атаки на сеть, социальная инженерия, угрозы и базовые меры сетевой защиты.",
+    "questionCount": 28
+  },
+  {
+    "id": "infsec-2",
+    "label": "OS and Endpoint Security",
+    "storedTopic": "OS and Endpoint Security",
+    "description": "Защита ОС (Windows/Linux), конечных точек, права доступа и антивирусная защита.",
+    "questionCount": 23
+  },
+  {
+    "id": "infsec-3",
+    "label": "Network Defense Principles",
+    "storedTopic": "Network Defense Principles",
+    "description": "Принципы, практики и процессы сетевой обороны, сегментация и мониторинг.",
+    "questionCount": 23
+  },
+  {
+    "id": "infsec-4",
+    "label": "Firewalls, Cryptography & Cloud",
+    "storedTopic": "Firewalls, Cryptography & Cloud",
+    "description": "Межсетевые экраны, криптография, PKI, VPN и безопасность облачных сервисов.",
+    "questionCount": 23
+  },
+  {
+    "id": "infsec-5",
+    "label": "Evaluating Security Alerts",
+    "storedTopic": "Evaluating Security Alerts",
+    "description": "Анализ сетевых оповещений, логов, SIEM, IDS/IPS и классификация событий.",
+    "questionCount": 19
+  },
+  {
+    "id": "infsec-6",
+    "label": "Vulnerability & Risk Management",
+    "storedTopic": "Vulnerability & Risk Management",
+    "description": "Оценка уязвимостей, CVSS, управление рисками, аудит и стандарты безопасности.",
+    "questionCount": 25
+  },
+  {
+    "id": "infsec-7",
+    "label": "Incident Response",
+    "storedTopic": "Incident Response",
+    "description": "Реагирование на инциденты, CSIRT, этапы NIST, сдерживание, устранение и восстановление.",
+    "questionCount": 17
+  }
+]
