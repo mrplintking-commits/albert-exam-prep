@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, Check, Clock3, Flag, ListChecks } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, CheckSquare, Clock3, Flag, ListChecks, Square } from 'lucide-react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ConfirmFinishDialog } from '../components/ConfirmFinishDialog'
 import { HintPanel } from '../components/HintPanel'
@@ -227,40 +227,53 @@ export function QuizPage() {
             <MathContent content={question.question} />
             {question.image && <img className="question-diagram" src={question.image} alt="Иллюстрация к заданию" />}
           </div>
-          {isMultiChoiceQuestion(question) && (() => {
+          {(() => {
+            const isMulti = isMultiChoiceQuestion(question)
             const requiredCount = getCorrectIndices(question).length
             const rawAnswer = attempt.answers[currentQuestionId]
             const selectedCount = Array.isArray(rawAnswer) ? rawAnswer.length : rawAnswer != null ? 1 : 0
+            const tooManySelected = isMulti && selectedCount > requiredCount
             return (
-              <p className="mb-3 text-xs font-semibold text-blue-700 dark:text-blue-300">
-                Несколько вариантов ответа · Выберите {requiredCount} (выбрано {selectedCount} из {requiredCount})
-              </p>
+              <>
+                {isMulti && (
+                  <div className={`mb-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-xs font-semibold ${tooManySelected ? 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200' : 'border-blue-200 bg-blue-50/80 text-blue-800 dark:border-blue-900 dark:bg-blue-950/40 dark:text-blue-200'}`}>
+                    <span>Несколько вариантов ответа · Выберите ровно {requiredCount}</span>
+                    <span>
+                      Выбрано {selectedCount} из {requiredCount}
+                      {tooManySelected ? ' (снимите лишний)' : ''}
+                    </span>
+                  </div>
+                )}
+                <div className="space-y-3" role="group" aria-label="Варианты ответа">
+                  {optionOrder.map((originalIndex, displayIndex) => {
+                    const selected = Array.isArray(rawAnswer)
+                      ? rawAnswer.includes(originalIndex)
+                      : rawAnswer === originalIndex
+                    const letter = String.fromCharCode(65 + displayIndex)
+                    return (
+                      <button
+                        key={`${originalIndex}-${displayIndex}`}
+                        className={`flex min-h-[60px] w-full items-center gap-3 rounded-xl border px-4 py-3 text-left transition sm:min-h-[66px] ${selected ? 'border-emerald-500 bg-emerald-50 text-emerald-950 ring-1 ring-emerald-300 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-100 dark:ring-emerald-800' : 'border-[var(--line)] bg-[var(--surface)] hover:border-blue-300 hover:bg-blue-50/50 dark:hover:border-blue-800 dark:hover:bg-blue-950/30'}`}
+                        type="button"
+                        aria-label={`Выбрать вариант ${letter}: ${accessibleOptionText(question.options[originalIndex])}`}
+                        aria-pressed={selected}
+                        data-selected={selected}
+                        onClick={() => chooseAnswer(originalIndex)}
+                      >
+                        <span className={`grid size-8 shrink-0 place-items-center rounded-lg text-sm font-bold ${selected ? 'bg-emerald-600 text-white dark:bg-emerald-700' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}`}>{letter}</span>
+                        <span className="min-w-0 flex-1"><MathContent content={question.options[originalIndex]} /></span>
+                        {isMulti
+                          ? selected
+                            ? <CheckSquare size={18} className="shrink-0 text-emerald-700 dark:text-emerald-300" aria-hidden="true" />
+                            : <Square size={18} className="shrink-0 text-slate-400 dark:text-slate-500" aria-hidden="true" />
+                          : selected && <Check size={17} className="shrink-0 text-emerald-700 dark:text-emerald-300" aria-hidden="true" />}
+                      </button>
+                    )
+                  })}
+                </div>
+              </>
             )
           })()}
-          <div className="space-y-3" role="group" aria-label="Варианты ответа">
-            {optionOrder.map((originalIndex, displayIndex) => {
-              const rawAnswer = attempt.answers[currentQuestionId]
-              const selected = Array.isArray(rawAnswer)
-                ? rawAnswer.includes(originalIndex)
-                : rawAnswer === originalIndex
-              const letter = String.fromCharCode(65 + displayIndex)
-              return (
-                <button
-                  key={`${originalIndex}-${displayIndex}`}
-                  className={`flex min-h-[60px] w-full items-center gap-3 rounded-xl border px-4 py-3 text-left transition sm:min-h-[66px] ${selected ? 'border-emerald-500 bg-emerald-50 text-emerald-950 ring-1 ring-emerald-300 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-100 dark:ring-emerald-800' : 'border-[var(--line)] bg-[var(--surface)] hover:border-blue-300 hover:bg-blue-50/50 dark:hover:border-blue-800 dark:hover:bg-blue-950/30'}`}
-                  type="button"
-                  aria-label={`Выбрать вариант ${letter}: ${accessibleOptionText(question.options[originalIndex])}`}
-                  aria-pressed={selected}
-                  data-selected={selected}
-                  onClick={() => chooseAnswer(originalIndex)}
-                >
-                  <span className={`grid size-8 shrink-0 place-items-center rounded-lg text-sm font-bold ${selected ? 'bg-emerald-600 text-white dark:bg-emerald-700' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}`}>{letter}</span>
-                  <span className="min-w-0 flex-1"><MathContent content={question.options[originalIndex]} /></span>
-                  {selected && <Check size={17} className="shrink-0 text-emerald-700 dark:text-emerald-300" aria-hidden="true" />}
-                </button>
-              )
-            })}
-          </div>
 
           <HintPanel {...getHintPresentation(question)} open={hintOpen} onToggle={toggleHint} />
 
