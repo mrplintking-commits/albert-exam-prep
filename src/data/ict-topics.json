@@ -4,28 +4,28 @@
     "label": "Command Line & File Systems",
     "storedTopic": "Command Line & File Systems",
     "description": "Пути, cmd, PowerShell, macOS Terminal, поиск, права (icacls/chmod) и история команд.",
-    "questionCount": 20
+    "questionCount": 18
   },
   {
     "id": "ict-2",
     "label": "Spreadsheets & Data Analysis",
     "storedTopic": "Spreadsheets & Data Analysis",
     "description": "Очистка данных, формулы, $‑ссылки, SUMIF/SUMIFS/COUNT/COUNTA, ошибки и диаграммы.",
-    "questionCount": 21
+    "questionCount": 18
   },
   {
     "id": "ict-3",
     "label": "Databases & SQL",
     "storedTopic": "Databases & SQL",
     "description": "ER‑диаграммы (Crow’s Foot), ключи, связи 1:1/1:N/M:N, DDL/DML/DCL, SELECT, GROUP BY и JOIN.",
-    "questionCount": 22
+    "questionCount": 18
   },
   {
     "id": "ict-4",
     "label": "Number Systems & Conversions",
     "storedTopic": "Number Systems & Conversions",
     "description": "Двоичная, восьмеричная, десятичная и 16‑ричная системы, переводы, триады и тетрады.",
-    "questionCount": 19
+    "questionCount": 18
   },
   {
     "id": "ict-5",
@@ -39,20 +39,20 @@
     "label": "Networks & IP Addressing",
     "storedTopic": "Networks & IP Addressing",
     "description": "Устройства, среды, топологии, OSI и TCP/IP, IPv4, подсети (subnetting) и утилиты диагностики.",
-    "questionCount": 23
+    "questionCount": 18
   },
   {
     "id": "ict-7",
     "label": "Cybersecurity & Traffic Analysis",
     "storedTopic": "Cybersecurity & Traffic Analysis",
     "description": "Триада CIA, риски, вредоносное ПО, атаки, ISO 27001/NIST CSF, TCP handshake и Wireshark.",
-    "questionCount": 21
+    "questionCount": 18
   },
   {
     "id": "ict-8",
     "label": "Web Technologies, Web Security & E-mail",
     "storedTopic": "Web Technologies, Web Security & E-mail",
     "description": "HTTP, HTML/CSS/JS, Flexbox, DOM, HTTPS/TLS, cookies, OWASP Top 10 (2025), SMTP/IMAP и DMARC.",
-    "questionCount": 28
+    "questionCount": 18
   }
 ]

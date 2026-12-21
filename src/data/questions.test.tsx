@@ -6,9 +6,10 @@ import { CALCULUS_TOPICS, ICT_TOPICS, INFSEC_TOPICS, KB2615_CALCULUS_TOPICS, KB2
 import { getCorrectIndices } from '../domain/attempts'
 
 describe('prepared ICT question bank', () => {
-  it('loads all 172 unique ICT questions with 5 valid options each', () => {
-    expect(ictQuestions).toHaveLength(172)
-    expect(new Set(ictQuestions.map((q) => q.id)).size).toBe(172)
+  it('loads all 144 unique lecture-based ICT questions with 5 valid options each', () => {
+    expect(ictQuestions).toHaveLength(144)
+    expect(new Set(ictQuestions.map((q) => q.id)).size).toBe(144)
+    expect(ictQuestions.every((q) => (q.source ?? '').startsWith('Lecture:'))).toBe(true)
 
     for (const question of ictQuestions) {
       expect(question.options).toHaveLength(5)
