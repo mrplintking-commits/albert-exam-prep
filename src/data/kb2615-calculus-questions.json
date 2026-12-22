@@ -844,216 +844,6 @@
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area of the figure bounded by the curves $y^2 = 9x$ and $y = 3x$:",
-    "options": [
-      "$0.5$",
-      "$1$",
-      "$1.5$",
-      "$2$",
-      "$0.25$"
-    ],
-    "correct_index": 0,
-    "hint": "Точки пересечения: $9x^2 = 9x \\Rightarrow x = 0, 1$. Интегрируй $3\\sqrt{x} - 3x$ от 0 до 1.",
-    "formula": "$$\\int_0^1 (3\\sqrt{x} - 3x)\\,dx = 2 - 1.5 = 0.5$$",
-    "solution": "Площадь равна $2x^{3/2} - \\frac{3}{2}x^2\\Big|_0^1 = 2 - 1.5 = 0.5$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-042",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area of the figure bounded by the curves $y = x^2 + 4x$ and $y = x + 4$:",
-    "options": [
-      "$\\dfrac{125}{6}$",
-      "$\\dfrac{125}{3}$",
-      "$\\dfrac{25}{6}$",
-      "$20$",
-      "$\\dfrac{64}{3}$"
-    ],
-    "correct_index": 0,
-    "hint": "Пересечение: $x^2 + 3x - 4 = 0 \\Rightarrow x = -4, 1$.",
-    "formula": "$$\\int_{-4}^1 (x + 4 - x^2 - 4x)\\,dx = \\frac{125}{6}$$",
-    "solution": "Интеграл от $-4$ до $1$ от $(4 - 3x - x^2)$ равен $\\frac{125}{6}$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-043",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area of the figure bounded by the curves $y = \\dfrac{1}{1 + x^2}$ and $y = \\dfrac{x^2}{2}$:",
-    "options": [
-      "$\\dfrac{\\pi}{2} - \\dfrac{1}{3}$",
-      "$\\dfrac{\\pi}{2} + \\dfrac{1}{3}$",
-      "$\\pi - \\dfrac{1}{3}$",
-      "$\\dfrac{\\pi}{4} - \\dfrac{1}{6}$",
-      "$\\dfrac{\\pi}{2} - \\dfrac{2}{3}$"
-    ],
-    "correct_index": 0,
-    "hint": "Точки пересечения $x = \\pm 1$. По симметрии $2\\int_0^1 (\\frac{1}{1+x^2} - \\frac{x^2}{2})dx$.",
-    "formula": "$$2\\left(\\arctan 1 - \\frac{1}{6}\\right) = 2\\left(\\frac{\\pi}{4} - \\frac{1}{6}\\right) = \\frac{\\pi}{2} - \\frac{1}{3}$$",
-    "solution": "Площадь равна $\\frac{\\pi}{2} - \\frac{1}{3}$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-044",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the arc length of the astroid $x = 2\\cos^3 t,\\; y = 2\\sin^3 t$:",
-    "options": [
-      "$12.00$",
-      "$6.00$",
-      "$24.00$",
-      "$8.00$",
-      "$4\\pi$"
-    ],
-    "correct_index": 0,
-    "hint": "Длина всей астроиды $x = a\\cos^3 t,\\; y = a\\sin^3 t$ равна $6a$.",
-    "formula": "$$L = 6a = 6 \\cdot 2 = 12.00$$",
-    "solution": "По формуле длины дуги астроиды $L = 6a = 12.00$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-045",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the arc length of the astroid $x = 4\\cos^3 t,\\; y = 4\\sin^3 t$:",
-    "options": [
-      "$24.00$",
-      "$12.00$",
-      "$16.00$",
-      "$48.00$",
-      "$8\\pi$"
-    ],
-    "correct_index": 0,
-    "hint": "Для астроиды $L = 6a$, здесь $a = 4$.",
-    "formula": "$$L = 6a = 6 \\cdot 4 = 24.00$$",
-    "solution": "Длина дуги астроиды при $a = 4$: $L = 6 \\cdot 4 = 24.00$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-046",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the arc length of the loop of the curve $x = \\sqrt{3}t^2,\\; y = t - t^3$:",
-    "options": [
-      "$4.00$",
-      "$2.00$",
-      "$6.00$",
-      "$3.46$",
-      "$8.00$"
-    ],
-    "correct_index": 0,
-    "hint": "Петля замыкается при $t \\in [-1, 1]$, и $(x')^2 + (y')^2 = (1 + 3t^2)^2$.",
-    "formula": "$$L = \\int_{-1}^1 (1 + 3t^2)\\,dt = \\left.(t + t^3)\\right|_{-1}^1 = 4.00$$",
-    "solution": "Интеграл даёт $2(1 + 1) = 4.00$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-047",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area bounded by the polar curve (lemniscate) $\\rho = 3\\sqrt{\\cos 2\\varphi}$:",
-    "options": [
-      "$9.00$",
-      "$4.50$",
-      "$18.00$",
-      "$3.00$",
-      "$9\\pi$"
-    ],
-    "correct_index": 0,
-    "hint": "Площадь лемнискаты $\\rho^2 = a^2\\cos 2\\varphi$ равна $a^2$.",
-    "formula": "$$S = a^2 = 3^2 = 9.00$$",
-    "solution": "Для $\\rho = 3\\sqrt{\\cos 2\\varphi}$ площадь равна $3^2 = 9.00$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-048",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area (to two decimal places) bounded by $y = \\sqrt{x}$ and $y = x^3$:",
-    "options": [
-      "$0.42$",
-      "$0.50$",
-      "$0.33$",
-      "$0.67$",
-      "$0.25$"
-    ],
-    "correct_index": 0,
-    "hint": "Пересечение в $x = 0$ и $x = 1$. Вычисли $\\int_0^1 (\\sqrt{x} - x^3)\\,dx$.",
-    "formula": "$$\\frac{2}{3} - \\frac{1}{4} = \\frac{5}{12} \\approx 0.42$$",
-    "solution": "$\\frac{2}{3} - \\frac{1}{4} = \\frac{5}{12} \\approx 0.42$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-049",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area (to two decimal places) bounded by the polar rose $\\rho = 4\\cos 3\\varphi$:",
-    "options": [
-      "$12.56$",
-      "$25.13$",
-      "$6.28$",
-      "$16.00$",
-      "$50.24$"
-    ],
-    "correct_index": 0,
-    "hint": "У розы $\\rho = a\\cos(3\\varphi)$ 3 лепестка, общая площадь $S = \\frac{\\pi a^2}{4}$.",
-    "formula": "$$S = \\frac{\\pi \\cdot 16}{4} = 4\\pi \\approx 12.56$$",
-    "solution": "Общая площадь трёхлепестковой розы: $4\\pi \\approx 12.56$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-050",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
-    "topic": "Areas & Arc Lengths",
-    "subtopic": "Areas & Arc Lengths",
-    "question": "Find the area (to two decimal places) bounded by the cardioid $\\rho = 2(1 - \\cos\\varphi)$:",
-    "options": [
-      "$18.84$",
-      "$12.56$",
-      "$6.28$",
-      "$9.42$",
-      "$25.12$"
-    ],
-    "correct_index": 0,
-    "hint": "Площадь кардиоиды $\\rho = a(1 - \\cos\\varphi)$ равна $\\frac{3}{2}\\pi a^2$.",
-    "formula": "$$S = \\frac{3}{2}\\pi \\cdot 4 = 6\\pi \\approx 18.84$$",
-    "solution": "При $a = 2$ площадь равна $6\\pi \\approx 18.84$.",
-    "verification_status": "verified_independently"
-  },
-  {
-    "id": "KB2615-CALC-051",
-    "parent_id": null,
-    "source": "2615КБ Calculus Problem Bank",
-    "type": "single_choice",
     "topic": "Differential Equations & Series",
     "subtopic": "Differential Equations & Series",
     "question": "Find the sum of the series $\\displaystyle \\sum_{n=1}^{\\infty} \\frac{1}{n(n + 2)}$:",
@@ -1071,7 +861,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-052",
+    "id": "KB2615-CALC-042",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1092,7 +882,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-053",
+    "id": "KB2615-CALC-043",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1113,7 +903,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-054",
+    "id": "KB2615-CALC-044",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1134,7 +924,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-055",
+    "id": "KB2615-CALC-045",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1155,7 +945,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-056",
+    "id": "KB2615-CALC-046",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1176,7 +966,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-057",
+    "id": "KB2615-CALC-047",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1197,7 +987,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-058",
+    "id": "KB2615-CALC-048",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1218,7 +1008,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-059",
+    "id": "KB2615-CALC-049",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
@@ -1239,7 +1029,7 @@
     "verification_status": "verified_independently"
   },
   {
-    "id": "KB2615-CALC-060",
+    "id": "KB2615-CALC-050",
     "parent_id": null,
     "source": "2615КБ Calculus Problem Bank",
     "type": "single_choice",
