@@ -1,86 +1,107 @@
 [
   {
     "id": "kb-ict-1",
-    "label": "ICT Basics & Standards",
-    "storedTopic": "ICT Basics & Standards",
-    "description": "Функции ИКТ, совместимость, стандарты и цикл обработки информации.",
-    "questionCount": 12
+    "label": "ICT Role & Standards",
+    "storedTopic": "ICT Role & Standards",
+    "description": "Роль ИКТ в обществе, стандарты (ISO/ITU/IEEE), цифровое неравенство и ЦУР ООН.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-2",
     "label": "Computer Systems & Hardware",
     "storedTopic": "Computer Systems & Hardware",
-    "description": "RAM/ROM, CPU, устройства ввода/вывода, носители и классификация ПК.",
-    "questionCount": 17
+    "description": "Архитектура фон Неймана, CPU/RAM/SSD, ввод-вывод, биты/байты, ASCII и UTF-8.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-3",
-    "label": "Software, Licensing & Emerging Tech",
-    "storedTopic": "Software, Licensing & Emerging Tech",
-    "description": "ОС, драйверы, лицензии (Freeware/Shareware), ИИ, VR, биометрия и квантовая криптография.",
-    "questionCount": 17
+    "label": "Software & Operating Systems",
+    "storedTopic": "Software & Operating Systems",
+    "description": "Системное и прикладное ПО, ОС (Windows/Linux/iOS/Android), драйверы и open-source.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-4",
-    "label": "HCI & Ergonomics",
-    "storedTopic": "HCI & Ergonomics",
-    "description": "GUI/CLI, голосовой и сенсорный интерфейсы, UX, обратная связь и эргономика.",
-    "questionCount": 15
+    "label": "User Interface & HCI",
+    "storedTopic": "User Interface & HCI",
+    "description": "GUI/CLI/VUI, HCI, юзабилити, доступность, прототипирование и тестирование.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-5",
-    "label": "File Management",
-    "storedTopic": "File Management",
-    "description": "Копирование, перемещение, Shift/Ctrl-выделение, иерархия папок и расширения.",
-    "questionCount": 15
+    "label": "Databases & SQL",
+    "storedTopic": "Databases & SQL",
+    "description": "Реляционная модель, СУБД, PK/FK, нормализация, ORM и базовые команды SQL.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-6",
-    "label": "Database Systems",
-    "storedTopic": "Database Systems",
-    "description": "Таблицы, поля, кортежи, первичные ключи, типы данных, запросы и агрегации.",
-    "questionCount": 17
+    "label": "Data Analysis & Mining",
+    "storedTopic": "Data Analysis & Mining",
+    "description": "Очистка данных, графики, классификация, кластеризация, прогнозирование и аномалии.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-7",
-    "label": "Spreadsheets & Modelling",
-    "storedTopic": "Spreadsheets & Modelling",
-    "description": "Абсолютные ссылки ($), AVERAGE, граничные значения, What-if анализ и диаграммы.",
-    "questionCount": 18
+    "label": "Computer Networks",
+    "storedTopic": "Computer Networks",
+    "description": "LAN/WAN, роутер/коммутатор, IPv4/IPv6, OSI, DHCP, оптоволокно и ping.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-8",
-    "label": "Multimedia Technologies",
-    "storedTopic": "Multimedia Technologies",
-    "description": "Интерактивность, видео, аудио, анимация, графика и сжатие файлов.",
-    "questionCount": 15
+    "label": "Cybersecurity & EDS",
+    "storedTopic": "Cybersecurity & EDS",
+    "description": "CIA-триада, malware, фишинг, firewall, шифрование, 2FA, DDoS и ЭЦП в РК.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-9",
-    "label": "Computer Networks",
-    "storedTopic": "Computer Networks",
-    "description": "Router, Switch, Hub, NIC, модем, LAN/WAN/Intranet, Wi-Fi, Bluetooth и скорость передачи.",
-    "questionCount": 18
+    "label": "Web, Internet & E-mail",
+    "storedTopic": "Web, Internet & E-mail",
+    "description": "WWW, URL/URI, DNS, HTML/CSS/JS, HTTPS, SMTP, IMAP и POP3.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-10",
-    "label": "Internet Technologies",
-    "storedTopic": "Internet Technologies",
-    "description": "DNS, SMTP/IMAP/POP3, HTTP/HTTPS, FTP, IPv4, URL/URN и порты 25/110/143.",
-    "questionCount": 17
+    "label": "Cloud, Virtualization & Mobile",
+    "storedTopic": "Cloud, Virtualization & Mobile",
+    "description": "ЦОД, IaaS/PaaS/SaaS, виртуализация, облачное хранение, 5G, GPS и NFC.",
+    "questionCount": 19
   },
   {
     "id": "kb-ict-11",
-    "label": "Web Authoring",
-    "storedTopic": "Web Authoring",
-    "description": "Слои веб-разработки, теги HTML, атрибуты href/src и свойства CSS.",
-    "questionCount": 17
+    "label": "Multimedia & Compression",
+    "storedTopic": "Multimedia & Compression",
+    "description": "Растр vs вектор, JPEG/PNG/MP3/MP4, lossless/lossy, 3D и FPS.",
+    "questionCount": 18
   },
   {
     "id": "kb-ict-12",
-    "label": "Cybersecurity, Safety & Ethics",
-    "storedTopic": "Cybersecurity, Safety & Ethics",
-    "description": "Триада CIA, вредоносное ПО, фишинг, шифрование, firewall, IDS, бэкапы и ТБ в лаборатории.",
-    "questionCount": 22
+    "label": "Smart Tech, IoT, AI & Blockchain",
+    "storedTopic": "Smart Tech, IoT, AI & Blockchain",
+    "description": "IoT, ИИ/ML/NLP, блокчейн, телемедицина, Big Data (3V) и Green IT.",
+    "questionCount": 18
+  },
+  {
+    "id": "kb-ict-13",
+    "label": "E-Business, E-Learning & E-Gov",
+    "storedTopic": "E-Business, E-Learning & E-Gov",
+    "description": "B2C/B2B/C2C, G2C/G2B, LMS (Moodle/Platonus), eGov.kz и правовое регулирование.",
+    "questionCount": 18
+  },
+  {
+    "id": "kb-ict-14",
+    "label": "Professional Software & Industry",
+    "storedTopic": "Professional Software & Industry",
+    "description": "CAD, ERP, SCADA, Smart Grid, EHR, 1С и научный поиск (Scopus/Scholar).",
+    "questionCount": 18
+  },
+  {
+    "id": "kb-ict-15",
+    "label": "Startups, FOSS & FinTech",
+    "storedTopic": "Startups, FOSS & FinTech",
+    "description": "Стартапы, FOSS, инкубаторы/акселераторы, MVP, венчур и FinTech/QR-платежи.",
+    "questionCount": 18
   }
 ]

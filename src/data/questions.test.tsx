@@ -128,11 +128,11 @@ describe('prepared InfoSec question bank', () => {
 })
 
 describe('prepared 2615КБ question banks', () => {
-  it('loads all 200 ICT (2615КБ) and 60 Calculus (2615КБ) questions with valid topics', () => {
-    expect(kb2615IctQuestions).toHaveLength(200)
-    expect(new Set(kb2615IctQuestions.map((q) => q.id)).size).toBe(200)
-    expect(KB2615_ICT_TOPICS).toHaveLength(12)
-    expect(KB2615_ICT_TOPICS.reduce((sum, t) => sum + (t.questionCount ?? 0), 0)).toBe(200)
+  it('loads all 280 ICT (2615КБ) and 60 Calculus (2615КБ) questions with valid topics', () => {
+    expect(kb2615IctQuestions).toHaveLength(280)
+    expect(new Set(kb2615IctQuestions.map((q) => q.id)).size).toBe(280)
+    expect(KB2615_ICT_TOPICS).toHaveLength(15)
+    expect(KB2615_ICT_TOPICS.reduce((sum, t) => sum + (t.questionCount ?? 0), 0)).toBe(280)
 
     expect(kb2615CalculusQuestions).toHaveLength(60)
     expect(new Set(kb2615CalculusQuestions.map((q) => q.id)).size).toBe(60)
