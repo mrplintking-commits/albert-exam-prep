@@ -66,8 +66,8 @@ export const SUBJECT_META: Record<Subject, SubjectMeta> = {
     id: 'calculus',
     title: 'Математический анализ',
     dativeTitle: 'математическому анализу',
-    description: '3 варианта по 25 заданий (70 мин) · 75 заданий по 5 темам',
-    dashboardDescription: 'Экзаменационный формат: 3 отдельных варианта по 25 заданий на 70 минут, а также случайный пробный экзамен и тесты по темам.',
+    description: '2 варианта по 25 заданий (70 мин) · 61 задание по 5 темам (Platonus)',
+    dashboardDescription: 'Экзаменационные задания Platonus (61 уникальное задание, проверено): 2 отдельных варианта по 25 заданий на 70 минут, случайный пробный экзамен и тесты по 5 темам.',
     homePath: '/',
     path: '/calculus',
     historyPath: '/calculus/history',
@@ -78,9 +78,8 @@ export const SUBJECT_META: Record<Subject, SubjectMeta> = {
     examQuestionCount: 25,
     examDurationMinutes: 70,
     variants: [
-      { id: 1, label: 'Вариант 1', description: 'Sample paper + 5 типовых заданий' },
-      { id: 2, label: 'Вариант 2', description: '25 новых заданий по всем темам' },
-      { id: 3, label: 'Вариант 3', description: '25 новых заданий по всем темам' },
+      { id: 1, label: 'Вариант 1', description: '25 заданий из базы Platonus (№1–25)' },
+      { id: 2, label: 'Вариант 2', description: '25 заданий из базы Platonus (№26–50)' },
     ],
   },
   'kb2615-ict': {

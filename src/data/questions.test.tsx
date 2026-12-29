@@ -45,11 +45,11 @@ describe('prepared ICT question bank', () => {
 })
 
 describe('prepared Calculus question bank', () => {
-  it('loads all 75 unique Calculus questions with 5 valid options and 25 per variant', () => {
-    expect(calculusQuestions).toHaveLength(75)
-    expect(new Set(calculusQuestions.map((q) => q.id)).size).toBe(75)
+  it('loads all 61 unique Calculus questions with 5 valid options and 25 per variant', () => {
+    expect(calculusQuestions).toHaveLength(61)
+    expect(new Set(calculusQuestions.map((q) => q.id)).size).toBe(61)
 
-    for (const variant of [1, 2, 3]) {
+    for (const variant of [1, 2]) {
       expect(calculusQuestions.filter((q) => q.variant === variant)).toHaveLength(25)
     }
 
@@ -70,7 +70,7 @@ describe('prepared Calculus question bank', () => {
     for (const topic of CALCULUS_TOPICS) {
       const matching = calculusQuestions.filter((q) => q.topic === topic.storedTopic)
       expect(matching).toHaveLength(topic.questionCount ?? 0)
-      expect(matching.length).toBeGreaterThanOrEqual(10)
+      expect(matching.length).toBeGreaterThanOrEqual(5)
     }
   })
 

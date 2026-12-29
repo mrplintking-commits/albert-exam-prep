@@ -3,35 +3,35 @@
     "id": "calc-1",
     "label": "Sets & Functions",
     "storedTopic": "Sets & Functions",
-    "description": "Элементы множеств, неравенства, ограниченность и область значений функций.",
-    "questionCount": 12
+    "description": "Неравенства, операции над множествами, область определения, значений и композиция функций.",
+    "questionCount": 6
   },
   {
     "id": "calc-2",
     "label": "Limits",
     "storedTopic": "Limits",
-    "description": "Пределы последовательностей, разности дробей, рациональные и замечательные пределы.",
-    "questionCount": 18
+    "description": "Раскрытие неопределённостей, правило Лопиталя, рациональные и замечательные пределы.",
+    "questionCount": 7
   },
   {
     "id": "calc-3",
-    "label": "Derivatives",
-    "storedTopic": "Derivatives",
-    "description": "Правила дифференцирования, производная сложной функции и значение производной в точке.",
-    "questionCount": 12
+    "label": "Derivatives & Applications",
+    "storedTopic": "Derivatives & Applications",
+    "description": "Правила дифференцирования, дифференциал, критические точки, перегибы, асимптоты, теоремы Ролля и Лагранжа.",
+    "questionCount": 20
   },
   {
     "id": "calc-4",
-    "label": "Function Analysis & Extrema",
-    "storedTopic": "Function Analysis & Extrema",
-    "description": "Интервалы возрастания и убывания, экстремумы и точки перегиба.",
-    "questionCount": 12
+    "label": "Integrals & Applications",
+    "storedTopic": "Integrals & Applications",
+    "description": "Интегрирование по частям и заменой, простейшие дроби, площади фигур, объёмы вращения и длина дуги.",
+    "questionCount": 23
   },
   {
     "id": "calc-5",
-    "label": "Integrals & Differential Equations",
-    "storedTopic": "Integrals & Differential Equations",
-    "description": "Метод замены, свойства интегралов, простейшие дроби и дифференциальные уравнения.",
-    "questionCount": 21
+    "label": "Differential Equations",
+    "storedTopic": "Differential Equations",
+    "description": "Разделяющиеся, линейные уравнения, уравнение Бернулли и линейные ОДУ 2-го порядка.",
+    "questionCount": 5
   }
 ]
